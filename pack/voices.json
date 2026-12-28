@@ -1,0 +1,88 @@
+{
+ "ids": {
+  "_infiltrat": [
+   "renegades"
+  ],
+  "_intercessor": [
+   "noise_marines"
+  ],
+  "_eradic": [
+   "noise_marines"
+  ],
+  "_infernus": [
+   "noise_marines"
+  ],
+  "_asintercessor": [
+   "noise_marines"
+  ],
+  "_asintjumppack": [
+   "raptor"
+  ],
+  "_bladeguard": [
+   "daemons/daemonette"
+  ],
+  "_eliminator": [
+   "noise_marines"
+  ],
+  "_terminator": [
+   "terminators"
+  ],
+  "_outrider": [
+   "biker"
+  ],
+  "_dreadnoughtrdm": [
+   "dreadnought"
+  ],
+  "_invictor": [
+   "dreadnought"
+  ],
+  "_gladiator": [
+   "chaos_landraider"
+  ],
+  "_repulsorexec": [
+   "chaos_landraider"
+  ],
+  "_primarch": [
+   "daemons/daemon_prince_greater"
+  ],
+  "_termcptuniq": [
+   "lord_terminator"
+  ],
+  "_chflibruniq": [
+   "sorcerer_lord",
+   "sorceror_lord"
+  ],
+  "_chaplainuniq": [
+   "aspiring_sorcerer"
+  ],
+  "_phoboscptuniq": [
+   "lord_khorne"
+  ],
+  "_asint_jumppack": [
+   "raptor"
+  ],
+  "unit_emc_fulgrim": [
+   "daemons/daemon_prince_greater"
+  ],
+  "unit_emc_lord": [
+   "lord"
+  ],
+  "unit_emc_sorcerer": [
+   "sorcerer_lord",
+   "sorceror_lord"
+  ],
+  "unit_emc_herald": [
+   "daemons/slaanesh_herald"
+  ],
+  "unit_emc_kakophonist": [
+   "noise_marines_champion"
+  ]
+ },
+ "default": [
+  "aspiring"
+ ],
+ "buildings": {
+  "voice": "buildings",
+  "events": []
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "emc",
+ "name": "Emperor's Children",
+ "value": 19,
+ "donor": "SpaceMarine",
+ "hud": {
+  "sprites": [
+   "SM_HUD_",
+   "SPM_",
+   "SM_UnitBar",
+   "SPM_UnitBar"
+  ],
+  "from": [
+   25,
+   65
+  ],
+  "to": 315,
+  "sat": 1.1,
+  "val": 0.9,
+  "minSat": 0.12,
+  "wash": {
+   "to": 315,
+   "sat": 0.5,
+   "val": 0.72
+  }
+ },
+ "heroes": [
+  {
+   "id": "unit_emc_fulgrim",
+   "donor": "unit_spm_primarch_lion",
+   "name": "Fulgrim",
+   "card": "fulgrim",
+   "blurb": "The Phoenician, Daemon Primarch of Slaanesh (Primarch rules)."
+  },
+  {
+   "id": "unit_emc_lord",
+   "donor": "unit_spm_termcptuniq_default",
+   "name": "Lord Exultant",
+   "card": "lord",
+   "blurb": "Seeks the perfect duel (Terminator Captain rules)."
+  },
+  {
+   "id": "unit_emc_sorcerer",
+   "donor": "unit_spm_chflibruniq_default",
+   "name": "Sorcerer of Slaanesh",
+   "card": "sorcerer",
+   "blurb": "Whispers and warpfire (Chief Librarian rules)."
+  },
+  {
+   "id": "unit_emc_herald",
+   "donor": "unit_spm_chaplainuniq_default",
+   "name": "Herald of Slaanesh",
+   "card": "herald",
+   "blurb": "Leads the dance (Chaplain rules)."
+  },
+  {
+   "id": "unit_emc_kakophonist",
+   "donor": "unit_spm_phoboscptuniq_default",
+   "name": "Lord Kakophonist",
+   "card": "kakophonist",
+   "blurb": "Conducts the wall of sound (Phobos Captain rules)."
+  }
+ ],
+ "resource": {
+  "name": "Excess",
+  "blurb": "Every sensation feeds it: damage dealt most of all.",
+  "donorIncome": false,
+  "income": {
+   "kill": {
+    "model": 0.02,
+    "vehicle": 0.15,
+    "structure": 0.1,
+    "hero": 0.4
+   },
+   "time": {
+    "perMinute": 0.1
+   },
+   "capture": 0.2
+  }
+ }
+}

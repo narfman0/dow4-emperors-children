@@ -1,0 +1,327 @@
+{
+ "names": {
+  "unit_emc_fulgrim_name": "Fulgrim",
+  "unit_emc_lord_name": "Lord Exultant",
+  "unit_emc_sorcerer_name": "Sorcerer of Slaanesh",
+  "unit_emc_herald_name": "Herald of Slaanesh",
+  "unit_emc_kakophonist_name": "Lord Kakophonist"
+ },
+ "prefixes": {
+  "unit_emc_infiltrat": "Cultists",
+  "unit_emc_intercessor": "Emperor's Children Legionaries",
+  "unit_emc_infernus": "Tormentors",
+  "unit_emc_asintercessor": "Flawless Blades",
+  "unit_emc_asintjumppack": "Raptors",
+  "unit_emc_bladeguard": "Daemonettes",
+  "unit_emc_eliminator": "Noise Marines",
+  "unit_emc_eradic": "Blastmasters",
+  "unit_emc_terminator": "Chaos Terminators",
+  "unit_emc_outrider": "Fiends of Slaanesh",
+  "unit_emc_dreadnoughtrdm": "Sonic Dreadnought",
+  "unit_emc_invictor": "Seducer",
+  "unit_emc_gladiator_reaper": "Chaos Predator",
+  "unit_emc_gladiator_valiant": "Chaos Vindicator",
+  "unit_emc_repulsorexec": "Chaos Land Raider",
+  "unit_emc_primarch": "Fulgrim",
+  "unit_emc_termcptuniq": "Lord Exultant",
+  "unit_emc_chflibruniq": "Sorcerer of Slaanesh",
+  "unit_emc_chaplainuniq": "Herald of Slaanesh",
+  "unit_emc_phoboscptuniq": "Lord Kakophonist",
+  "bdg_emc_hq": "Desecrated Stronghold",
+  "bdg_emc_production1": "Chaos Temple",
+  "bdg_emc_production2": "Machine Pit",
+  "bdg_emc_production3": "Daemon Pit",
+  "bdg_emc_researchcenter": "Sacrificial Circle",
+  "bdg_emc_redeployment": "Warp Gate",
+  "bdg_emc_droppod": "Dreadclaw",
+  "bdg_emc_listeningpost": "Listening Post",
+  "bdg_emc_powergenerator": "Plasma Generator",
+  "bdg_emc_powernode": "Power Node",
+  "bdg_emc_turretsmall": "Heavy Bolter Turret",
+  "bdg_emc_turretlarge": "Hellfire Tower",
+  "strat_emc_attack_bombingrun": "Heldrake Strike",
+  "strat_emc_attack_orbitalbeam": "Warp Storm",
+  "strat_emc_buff_veterancy": "Dark Favour",
+  "strat_emc_debuff_globalcombat": "Curse of Chaos",
+  "strat_emc_util_globalreveal": "Warp Sight",
+  "abi_emc_chflibruniq_smite": "Doombolt",
+  "abi_emc_chflibruniq_nullzone": "Warp Rift",
+  "abi_emc_chflibruniq_shield": "Warp Shield",
+  "abi_emc_chflibruniq_aoe_attack": "Chains of Torment",
+  "abi_emc_chflibruniq_rapid": "Warptime",
+  "abi_emc_chaplainuniq_charge": "Dark Zeal",
+  "abi_emc_chaplainuniq_boost_melee": "Litany of Slaughter",
+  "abi_emc_chaplainuniq_boost_defense": "Litany of Despair",
+  "abi_emc_chaplainuniq_boost_offence": "Dark Sermon",
+  "abi_emc_phoboscptuniq_snipershot": "Killing Shot",
+  "abi_emc_phoboscptuniq_bomb_plant": "Blight Charge",
+  "abi_emc_phoboscptuniq_vision": "Dark Omen",
+  "abi_emc_termcptuniq_battlecry": "Dark Glory",
+  "abi_emc_termcptuniq_active_defence": "Mark of Chaos",
+  "abi_emc_lion_battlecry": "Daemonic Roar",
+  "abi_emc_lion_charge": "Daemonic Charge",
+  "strat_emc_reinforce_eliminator": "Noise Marines Reinforcements",
+  "strat_emc_reinforce_outrider": "Fiends of Slaanesh Reinforcements",
+  "strat_emc_reinforce_terminator": "Chaos Terminators Reinforcements",
+  "upg_emc_sergeants": "Aspiring Champions",
+  "upg_emc_intercessorsgt_hmrplasma": "Champion: Power Maul and Plasma Pistol",
+  "upg_emc_intercessorsgt_pwrflame": "Champion: Power Sword and Hand Flamer",
+  "upg_emc_intercessorsgt_plasma_supercharge": "Champion: Overcharged Plasma",
+  "upg_emc_asintercessorsgt_chainswdplasma": "Skull Champion: Chainsword and Plasma Pistol",
+  "upg_emc_asintercessorsgt_hmrbolt": "Skull Champion: Power Maul and Bolt Pistol",
+  "upg_emc_asintercessorsgt_hmrplasma": "Skull Champion: Power Maul and Plasma Pistol",
+  "upg_emc_asintercessorsgt_pwrbolt": "Skull Champion: Power Sword and Bolt Pistol",
+  "upg_emc_asintercessorsgt_pwrflame": "Skull Champion: Power Sword and Hand Flamer",
+  "upg_emc_asintercessorsgt_plasma_supercharge": "Skull Champion: Overcharged Plasma",
+  "upg_emc_asintjumppacksgt_chainswdplasma": "Raptor Champion: Chainsword and Plasma Pistol",
+  "upg_emc_asintjumppacksgt_hmrbolt": "Raptor Champion: Power Maul and Bolt Pistol",
+  "upg_emc_asintjumppacksgt_hmrplasma": "Raptor Champion: Power Maul and Plasma Pistol",
+  "upg_emc_asintjumppacksgt_pwrbolt": "Raptor Champion: Power Sword and Bolt Pistol",
+  "upg_emc_asintjumppacksgt_pwrflame": "Raptor Champion: Power Sword and Hand Flamer",
+  "upg_emc_asintjumppacksgt_pwrplasma": "Raptor Champion: Power Sword and Plasma Pistol",
+  "upg_emc_eliminatorsgt_instigatorcarbine": "Noise Champion: Sonic Carbine",
+  "upg_emc_intercessor_autoboltrifle": "Rapid-Fire Bolters",
+  "upg_emc_intercessor_stalkerboltrifle": "Marksman Bolters",
+  "upg_emc_intercessor_auxgrenade": "Grenade Launchers",
+  "upg_emc_intercessor_grenade_ability": "Frag Grenades",
+  "upg_emc_intercessor_pyreblaster": "Flamers",
+  "upg_emc_asintjumppack_chainswd": "Raptor Chainswords",
+  "upg_emc_jumppack_ability": "Jump Pack Assault",
+  "upg_emc_eliminator_lasfusil": "Blastmasters",
+  "upg_emc_eradic_heavymeltarifle": "Multi-meltas",
+  "upg_emc_infiltrat_heal": "Dark Chirurgery",
+  "upg_emc_terminator_assaultcannon": "Reaper Autocannon",
+  "upg_emc_terminator_hvyflamer": "Heavy Flamer",
+  "upg_emc_dreadnoughtrdm_onsgatling": "Reaper Autocannon",
+  "upg_emc_dreadnoughtrdm_plasmainci": "Plasma Cannon",
+  "upg_emc_dreadnoughtrdm_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_emc_dreadnoughtrdm_icarusrocketpod": "Havoc Launcher",
+  "upg_emc_invictor_incendium": "Twin Heavy Flamer",
+  "upg_emc_invictor_twinautocannon": "Reaper Autocannon",
+  "upg_emc_invictor_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_emc_gladiator_reaper": "Autocannon Turret",
+  "upg_emc_gladiator_valiant": "Demolisher Cannon",
+  "upg_emc_gladiator_icarus": "Havoc Launcher",
+  "upg_emc_repulsorexec_lasdestroyer": "Twin Lascannon",
+  "upg_emc_repulsorexec_plasmainci": "Plasma Destroyer",
+  "upg_emc_repulsorexec_plasmainci_overcharge": "Plasma Destroyer Overcharge",
+  "upg_emc_repulsorexec_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_emc_repulsorexec_icarusrocketpod": "Havoc Launcher",
+  "upg_emc_production1_upgrade1": "Expand Chaos Temple",
+  "upg_emc_production2_upgrade1": "Expand Machine Pit",
+  "upg_emc_production3_upgrade1": "Expand Daemon Pit",
+  "upg_emc_powergenerator": "Plasma Generator",
+  "upg_emc_listeningpost_upgrade1": "Fortify Listening Post",
+  "upg_emc_listeningpost_upgrade2": "Fortify Listening Post II",
+  "upg_emc_turretlarge_heavyflamer": "Hellfire Flamers",
+  "upg_emc_turretsmall_twinlastalon": "Twin Lascannon",
+  "upg_emc_chflibruniq_smite_ability": "Doombolt",
+  "upg_emc_chflibruniq_smite_lightning": "Doombolt: Warp Lightning",
+  "upg_emc_chflibruniq_smite_stun": "Doombolt: Daze",
+  "upg_emc_chflibruniq_nullzone": "Warp Rift",
+  "upg_emc_chflibruniq_shield": "Warp Shield",
+  "upg_emc_chflibruniq_aoe_attack": "Chains of Torment",
+  "upg_emc_chflibruniq_rapid": "Warptime",
+  "upg_emc_chflibruniq_weapon_forcestaff": "Force Staff",
+  "upg_emc_chflibruniq_attach_buff": "Sorcerer's Coven",
+  "upg_emc_chflibruniq_attach_buff_boost": "Coven: Warp Fury",
+  "upg_emc_chflibruniq_attach_buff_defensive": "Coven: Warp Wards",
+  "upg_emc_chaplainuniq_charge": "Dark Zeal",
+  "upg_emc_chaplainuniq_boost_melee": "Litany of Slaughter",
+  "upg_emc_chaplainuniq_boost_defense": "Litany of Despair",
+  "upg_emc_chaplainuniq_boost_offence": "Dark Sermon",
+  "upg_emc_chaplainuniq_boost_charge": "Litany of Wrath",
+  "upg_emc_chaplainuniq_boost_delaydeath": "Litany of Defiance",
+  "upg_emc_chaplainuniq_lowhpbonus": "Bloodied Fervour",
+  "upg_emc_chaplainuniq_weapon_default": "Accursed Crozius",
+  "upg_emc_chaplainuniq_attach_buff": "Bearer's Congregation",
+  "upg_emc_chaplainuniq_attackers_debuff": "Aura of Dread",
+  "upg_emc_phoboscptuniq_snipershot_ability": "Killing Shot",
+  "upg_emc_phoboscptuniq_bettersniper": "Killing Shot: Honed",
+  "upg_emc_phoboscptuniq_bomb_plant_ability": "Blight Charge",
+  "upg_emc_phoboscptuniq_vision": "Dark Omen",
+  "upg_emc_phoboscptuniq_stealth": "Shroud of Shadow",
+  "upg_emc_phoboscptuniq_attach_buff": "Champion's Warband",
+  "upg_emc_phoboscptuniq_attach_buff_stealth": "Warband: Shrouded",
+  "upg_emc_phoboscptuniq_target_debuff": "Mark for Death",
+  "upg_emc_phoboscptuniq_weapon_plasma": "Combi-plasma",
+  "upg_emc_phoboscptuniq_weapon_default": "Champion's Bolter",
+  "upg_emc_termcptuniq_battlecry_buff": "Dark Glory",
+  "upg_emc_termcptuniq_active_defence": "Mark of Chaos",
+  "upg_emc_termcptuniq_weapon_assaultcannon": "Reaper Autocannon",
+  "upg_emc_termcptuniq_weapon_hammer": "Daemon Maul",
+  "upg_emc_termcptuniq_weapon_default": "Daemon Blade",
+  "upg_emc_termcptuniq_attach_buff": "Lord's Retinue",
+  "upg_emc_termcptuniq_attach_buff_toughness": "Retinue: Hardened",
+  "upg_emc_termcptuniq_passive_defence": "Warp-Forged Plate",
+  "upg_emc_termcptuniq_melee_passive": "Blade Mastery",
+  "upg_emc_lion_battlecry": "Daemonic Roar",
+  "upg_emc_lion_charge": "Daemonic Charge",
+  "res_emc_advancedprod_damage_1": "Daemonforged Weapons I",
+  "res_emc_advancedprod_damage_2": "Daemonforged Weapons II",
+  "res_emc_advancedprod_damage_3": "Daemonforged Weapons III",
+  "res_emc_basebuildings_health_1": "Hardened Structures",
+  "res_emc_basicinfantry_health_1": "Unholy Vigour I",
+  "res_emc_basicinfantry_health_2": "Unholy Vigour II",
+  "res_emc_basicinfantry_health_3": "Unholy Vigour III",
+  "res_emc_conquerspeed_1": "Swift Conquest I",
+  "res_emc_conquerspeed_2": "Swift Conquest II",
+  "res_emc_droppod_strength_1": "Dreadclaw Plating",
+  "res_emc_droppod_weapons_1": "Dreadclaw Weapons",
+  "res_emc_fortifications_health_1": "Reinforced Turrets I",
+  "res_emc_fortifications_health_2": "Reinforced Turrets II",
+  "res_emc_gladiator_armor_1": "Tank Armour I",
+  "res_emc_gladiator_armor_2": "Tank Armour II",
+  "res_emc_listeningposts_health_1": "Listening Post Plating I",
+  "res_emc_listeningposts_health_2": "Listening Post Plating II",
+  "res_emc_listeningposts_health_3": "Listening Post Plating III",
+  "res_emc_outrider_meleedamage_1": "Biker Chainblades",
+  "res_emc_power_income_1": "Plasma Siphon I",
+  "res_emc_power_income_2": "Plasma Siphon II",
+  "res_emc_power_income_3": "Plasma Siphon III",
+  "res_emc_production2_productionspeed_terminator": "Terminator Muster",
+  "res_emc_production3_xp_buff_1": "Long War Veterans",
+  "res_emc_productionspeed_prod1": "Temple Muster",
+  "res_emc_redeployment_slots_1": "Warp Gate Capacity",
+  "res_emc_repulsor": "Chaos Land Raider",
+  "res_emc_reserve_slots_1": "Reserve Capacity",
+  "res_emc_reservespeed_1": "Swift Reserves",
+  "res_emc_resistance_meleedamage_1": "Warp-Hardened Armour",
+  "res_emc_runandgun_buff_1": "Relentless Advance",
+  "res_emc_startingunits_armor_1": "Scavenged Armour",
+  "res_emc_stealth_strength_1": "Shrouding Rites",
+  "res_emc_tank_invulsave_1": "Daemonic Wards",
+  "res_emc_veterancy_common_1": "Blooded Warband",
+  "res_emc_veterancy_production2_1": "Blooded Engines",
+  "res_emc_walker_toughness_1": "Dreadnought Hide",
+  "res_emc_walkers_health_1": "Dreadnought Frame I",
+  "res_emc_walkers_health_2": "Dreadnought Frame II",
+  "res_emc_weaponbuff_flamethrowers_1": "Warpflame"
+ },
+ "words": [
+  [
+   "Invictor Tactical Warsuit Squad",
+   "Seducer"
+  ],
+  [
+   "Redemptor Dreadnought Squad",
+   "Sonic Dreadnought"
+  ],
+  [
+   "Assault Intercessor Squad",
+   "Flawless Blades"
+  ],
+  [
+   "Invictor Tactical Warsuit",
+   "Seducer"
+  ],
+  [
+   "Bladeguard Veteran Squad",
+   "Daemonettes"
+  ],
+  [
+   "Redemptor Dreadnought",
+   "Sonic Dreadnought"
+  ],
+  [
+   "Assault Intercessor",
+   "Flawless Blades"
+  ],
+  [
+   "Bladeguard Veteran",
+   "Daemonettes"
+  ],
+  [
+   "Infiltrator Squad",
+   "Cultists"
+  ],
+  [
+   "Intercessor Squad",
+   "Emperor's Children Legionaries"
+  ],
+  [
+   "Thunderhawk Relay",
+   "Warp Gate"
+  ],
+  [
+   "Hammerfall Bunker",
+   "Hellfire Tower"
+  ],
+  [
+   "Eliminator Squad",
+   "Noise Marines"
+  ],
+  [
+   "Eradicator Squad",
+   "Blastmasters"
+  ],
+  [
+   "Terminator Squad",
+   "Chaos Terminators"
+  ],
+  [
+   "Tarantula Turret",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "Chapel Barracks",
+   "Chaos Temple"
+  ],
+  [
+   "Space Marines",
+   "Emperor's Children"
+  ],
+  [
+   "Auspex Shrine",
+   "Listening Post"
+  ],
+  [
+   "Space Marine",
+   "Emperor's Child"
+  ],
+  [
+   "Chapter Keep",
+   "Desecrated Stronghold"
+  ],
+  [
+   "Infiltrator",
+   "Cultists"
+  ],
+  [
+   "Intercessor",
+   "Emperor's Children Legionaries"
+  ],
+  [
+   "Eliminator",
+   "Noise Marines"
+  ],
+  [
+   "Eradicator",
+   "Blastmasters"
+  ],
+  [
+   "Terminator",
+   "Chaos Terminators"
+  ],
+  [
+   "Strategium",
+   "Sacrificial Circle"
+  ],
+  [
+   "Drop Pod",
+   "Dreadclaw"
+  ],
+  [
+   "Chapter",
+   "Warband"
+  ],
+  [
+   "Armoury",
+   "Machine Pit"
+  ],
+  [
+   "Sanctum",
+   "Daemon Pit"
+  ]
+ ]
+}
