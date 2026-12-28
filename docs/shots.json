@@ -25,153 +25,190 @@
  "units": [
   [
    "fulgrim",
-   "Fulgrim"
+   "Fulgrim",
+   "rt5-emc"
   ],
   [
    "lord",
-   "Lord Exultant"
+   "Lord Exultant",
+   "rt5-emc"
   ],
   [
    "sorcerer",
-   "Sorcerer of Slaanesh"
+   "Sorcerer of Slaanesh",
+   "rt5-emc"
   ],
   [
    "herald",
-   "Herald of Slaanesh"
+   "Herald of Slaanesh",
+   "rt5-emc"
   ],
   [
    "kakophonist",
-   "Lord Kakophonist"
+   "Lord Kakophonist",
+   "rt5-emc"
   ],
   [
    "cultist",
-   "Cultists"
+   "Cultists",
+   "rt5-emc"
   ],
   [
    "legionary",
-   "Emperor's Children Legionaries"
+   "Emperor's Children Legionaries",
+   "rt5-emc"
   ],
   [
    "flamer",
-   "Emperor's Children Legionaries"
+   "Tormentors",
+   "sf5-emc"
   ],
   [
    "flawless_blade",
-   "Flawless Blades"
+   "Flawless Blades",
+   "rt5-emc"
   ],
   [
    "terminator",
-   "Chaos Terminators"
+   "Chaos Terminators",
+   "sf5-emc"
   ],
   [
    "noise_marine",
-   "Noise Marines"
+   "Noise Marines",
+   "rt5-emc"
   ],
   [
    "blastmaster",
-   "Blastmasters"
+   "Blastmasters",
+   "rt5-emc"
   ],
   [
    "noise_champion",
-   "Squad champion"
+   "Squad champion",
+   "rt5-emc"
   ],
   [
    "raptor",
-   "Raptors"
+   "Raptors",
+   "rt5-emc"
   ],
   [
    "raptor_champion",
-   "Raptor champion"
+   "Raptor champion",
+   "sf5-emc"
   ],
   [
    "daemonette",
-   "Daemonettes"
+   "Daemonettes",
+   "sf5-emc"
   ],
   [
    "fiend",
-   "Fiends of Slaanesh"
+   "Fiends of Slaanesh",
+   "rt5-emc"
   ],
   [
    "seducer",
-   "Seducer"
+   "Seducer",
+   "rt5-emc"
   ],
   [
    "dreadnought",
-   "Sonic Dreadnought"
+   "Sonic Dreadnought",
+   "rt5-emc"
   ],
   [
    "predator",
-   "Chaos Predator"
+   "Chaos Predator",
+   "rt5-emc"
   ],
   [
    "vindicator",
-   "Chaos Vindicator"
+   "Chaos Vindicator",
+   "sf5-emc"
   ],
   [
    "land_raider",
-   "Chaos Land Raider"
+   "Chaos Land Raider",
+   "rt5-emc"
   ]
  ],
  "buildings": [
   [
    "bld_hq",
-   "Desecrated Stronghold"
+   "Desecrated Stronghold",
+   "bl5-emc"
   ],
   [
    "bld_temple",
-   "Chaos Temple"
+   "Chaos Temple",
+   "bl5-emc"
   ],
   [
    "bld_machine_pit",
-   "Machine Pit"
+   "Machine Pit",
+   "bl5-emc"
   ],
   [
    "bld_daemon_pit",
-   "Daemon Pit"
+   "Daemon Pit",
+   "bl5-emc"
   ],
   [
    "bld_circle",
-   "Sacrificial Circle"
+   "Sacrificial Circle",
+   "bl5-emc"
   ],
   [
    "bld_warpgate",
-   "Warp Gate"
+   "Warp Gate",
+   "bl5-emc"
   ],
   [
    "bld_listening_post",
-   "Listening Post"
+   "Listening Post",
+   "bl5-emc"
   ],
   [
    "bld_listening_post_2",
-   "Listening Post"
+   "Listening Post (upgraded)",
+   "bl5-emc"
   ],
   [
    "bld_listening_post_3",
-   "Listening Post"
+   "Listening Post (fully upgraded)",
+   "bl5-emc"
   ],
   [
    "bld_generator",
-   "Plasma Generator"
+   "Plasma Generator",
+   "bl5-emc"
   ],
   [
    "bld_power_node",
-   "Power Node"
+   "Power Node",
+   "bl5-emc"
   ],
   [
    "bld_turret",
-   "Heavy Bolter Turret"
+   "Heavy Bolter Turret",
+   "bl5-emc"
   ],
   [
    "bld_turret_missile",
-   "Heavy Bolter Turret"
+   "Missile Turret",
+   "bl5-emc"
   ],
   [
    "bld_tower",
-   "Hellfire Tower"
+   "Hellfire Tower",
+   "bl5-emc"
   ],
   [
    "bld_dreadclaw",
-   "Dreadclaw"
+   "Dreadclaw",
+   "bl5-emc"
   ]
  ]
 }

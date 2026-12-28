@@ -6,6 +6,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 **Status:** experimental. It loads, shows its own models, and its AI won its check match; nobody has played it by hand yet.
 
 <!-- base -->
+![Emperor's Children: units and buildings in the game](docs/base.jpg)
 <!-- /base -->
 
 ## Commanders
@@ -62,9 +63,21 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Install
 
+There is no download of this faction yet. With the tables alone it plays, but looks and sounds like the Space Marines.
+
 1. Install the DoW4 Factions plugin (see its README).
 2. Copy this repository's `pack/` folder to `BepInEx/plugins/DoW4Factions/packs/emc/`.
 3. Pick **Emperor's Children** in the skirmish lobby's faction list.
+
+## Better models, if you own Space Marine 2
+
+`python better_models.py` makes better models from your own copy of:
+
+| Your game | Units |
+|---|---|
+| Warhammer 40,000: Space Marine 2 | 4: Cultists, Emperor's Children Legionaries, Raptors, Sonic Dreadnought |
+
+They stay on your machine and are never part of a download.
 
 ## What is in this repository
 
@@ -79,6 +92,32 @@ is by KING Art Games.
 ## Screenshots
 
 <!-- shots -->
+![Emperor's Children fighting Orks in a test run](docs/match.jpg)
+
+*All pictures are from test runs that place the faction's units and buildings on the map at once; in the one above Orks were put next to them.*
+
+### Unit pictures
+
+| | | |
+|---|---|---|
+| ![Fulgrim](docs/units/fulgrim.jpg)<br>Fulgrim | ![Lord Exultant](docs/units/lord.jpg)<br>Lord Exultant | ![Sorcerer of Slaanesh](docs/units/sorcerer.jpg)<br>Sorcerer of Slaanesh |
+| ![Herald of Slaanesh](docs/units/herald.jpg)<br>Herald of Slaanesh | ![Lord Kakophonist](docs/units/kakophonist.jpg)<br>Lord Kakophonist | ![Cultists](docs/units/cultist.jpg)<br>Cultists |
+| ![Emperor's Children Legionaries](docs/units/legionary.jpg)<br>Emperor's Children Legionaries | ![Tormentors](docs/units/flamer.jpg)<br>Tormentors | ![Flawless Blades](docs/units/flawless_blade.jpg)<br>Flawless Blades |
+| ![Chaos Terminators](docs/units/terminator.jpg)<br>Chaos Terminators | ![Noise Marines](docs/units/noise_marine.jpg)<br>Noise Marines | ![Blastmasters](docs/units/blastmaster.jpg)<br>Blastmasters |
+| ![Squad champion](docs/units/noise_champion.jpg)<br>Squad champion | ![Raptors](docs/units/raptor.jpg)<br>Raptors | ![Raptor champion](docs/units/raptor_champion.jpg)<br>Raptor champion |
+| ![Daemonettes](docs/units/daemonette.jpg)<br>Daemonettes | ![Fiends of Slaanesh](docs/units/fiend.jpg)<br>Fiends of Slaanesh | ![Seducer](docs/units/seducer.jpg)<br>Seducer |
+| ![Sonic Dreadnought](docs/units/dreadnought.jpg)<br>Sonic Dreadnought | ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator |
+| ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |  |  |
+
+### Building pictures
+
+| | | |
+|---|---|---|
+| ![Desecrated Stronghold](docs/buildings/bld_hq.jpg)<br>Desecrated Stronghold | ![Chaos Temple](docs/buildings/bld_temple.jpg)<br>Chaos Temple | ![Machine Pit](docs/buildings/bld_machine_pit.jpg)<br>Machine Pit |
+| ![Daemon Pit](docs/buildings/bld_daemon_pit.jpg)<br>Daemon Pit | ![Sacrificial Circle](docs/buildings/bld_circle.jpg)<br>Sacrificial Circle | ![Warp Gate](docs/buildings/bld_warpgate.jpg)<br>Warp Gate |
+| ![Listening Post](docs/buildings/bld_listening_post.jpg)<br>Listening Post | ![Listening Post (upgraded)](docs/buildings/bld_listening_post_2.jpg)<br>Listening Post (upgraded) | ![Listening Post (fully upgraded)](docs/buildings/bld_listening_post_3.jpg)<br>Listening Post (fully upgraded) |
+| ![Plasma Generator](docs/buildings/bld_generator.jpg)<br>Plasma Generator | ![Power Node](docs/buildings/bld_power_node.jpg)<br>Power Node | ![Heavy Bolter Turret](docs/buildings/bld_turret.jpg)<br>Heavy Bolter Turret |
+| ![Missile Turret](docs/buildings/bld_turret_missile.jpg)<br>Missile Turret | ![Hellfire Tower](docs/buildings/bld_tower.jpg)<br>Hellfire Tower | ![Dreadclaw](docs/buildings/bld_dreadclaw.jpg)<br>Dreadclaw |
 <!-- /shots -->
 
 ## State on 2026-12-28
