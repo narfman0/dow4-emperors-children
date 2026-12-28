@@ -26,42 +26,42 @@
   [
    "fulgrim",
    "Fulgrim",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "lord",
    "Lord Exultant",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "sorcerer",
    "Sorcerer of Slaanesh",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "herald",
    "Herald of Slaanesh",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "kakophonist",
    "Lord Kakophonist",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "cultist",
    "Cultists",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "legionary",
    "Emperor's Children Legionaries",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "flamer",
    "Tormentors",
-   "sf5-emc"
+   "un5-emc"
   ],
   [
    "flawless_blade",
@@ -71,67 +71,67 @@
   [
    "terminator",
    "Chaos Terminators",
-   "sf5-emc"
+   "un5-emc"
   ],
   [
    "noise_marine",
    "Noise Marines",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "blastmaster",
    "Blastmasters",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "noise_champion",
    "Squad champion",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "raptor",
    "Raptors",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "raptor_champion",
    "Raptor champion",
-   "sf5-emc"
+   "un5-emc"
   ],
   [
    "daemonette",
    "Daemonettes",
-   "sf5-emc"
+   "un5-emc"
   ],
   [
    "fiend",
    "Fiends of Slaanesh",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "seducer",
    "Seducer",
-   "rt5-emc"
+   "rt6-emc"
   ],
   [
    "dreadnought",
    "Sonic Dreadnought",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "predator",
    "Chaos Predator",
-   "rt5-emc"
+   "un5-emc"
   ],
   [
    "vindicator",
    "Chaos Vindicator",
-   "sf5-emc"
+   "un5-emc"
   ],
   [
    "land_raider",
    "Chaos Land Raider",
-   "rt5-emc"
+   "un5-emc"
   ]
  ],
  "buildings": [
