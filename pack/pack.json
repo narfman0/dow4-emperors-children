@@ -63,7 +63,7 @@
  ],
  "resource": {
   "name": "Excess",
-  "blurb": "Every sensation feeds it: damage dealt most of all.",
+  "blurb": "Every sensation feeds it: each kill, and each place taken most of all.",
   "donorIncome": false,
   "income": {
    "kill": {

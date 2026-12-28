@@ -124,7 +124,7 @@ is by KING Art Games.
 
 - **Models:** 37 of 37 photographed in the last tour.
 - **Skirmish AI:** check match **won** (this faction on VeryHard with two stock allies against three VeryEasy opponents, one map).
-- **Resource:** **Excess**: Every sensation feeds it: damage dealt most of all.
+- **Resource:** **Excess**: Every sensation feeds it: each kill, and each place taken most of all.
 - **Fulgrim** is a stand-in in this pack: the model is Ultimate Apocalypse's Daemon Prince of Slaanesh. A model of your own goes over it as `models/override/fulgrim.tyrm` (`tools/pack_override.py`).
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
