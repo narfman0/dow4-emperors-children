@@ -1,7 +1,7 @@
 # Emperor's Children for Dawn of War IV
 
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Emperor's Children** as its own entry in the
-skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
+skirmish lobby, playing on the Space Marines rules. Skirmish; online play is experimental, read [the warnings](https://github.com/narfman0/dow4-factions#multiplayer-experimental-read-this-first) first.
 
 **Status:** experimental. It loads, shows its own models, and its AI won its check match; nobody has played it by hand yet.
 
