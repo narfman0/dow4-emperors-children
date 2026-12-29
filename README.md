@@ -129,7 +129,9 @@ is by KING Art Games.
 - **Models:** 37 of 37 photographed in the last tour.
 - **Skirmish AI:** check match **won** (this faction on VeryHard with two stock allies against three VeryEasy opponents, one map).
 - **Resource:** **Excess**: Every sensation feeds it: each kill, and each place taken most of all.
-- **Fulgrim** is a stand-in in this pack: the model is Ultimate Apocalypse's Daemon Prince of Slaanesh. A model of your own goes over it as `models/override/fulgrim.tyrm` (`tools/pack_override.py`).
+- **Fulgrim** is a 3D-print sculpt: "Snakey prince full of grim" by **terxpl** ([Cults3D](https://cults3d.com/en/3d-model/game/snakey-prince-full-of-grim)). Changed by this project: reduced for the game, coloured, given a skeleton and
+  animations. The sculpt stays terxpl's and is not under this repository's licence: ask the maker before using it for anything else.
+  In the Army Painter he keeps his own colours in every scheme.
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
 Not tested: playing it by hand, the HUD colour, voices by ear, animations judged in motion, stratagem and ability names on screen, other maps, matches between two Chaos factions.
