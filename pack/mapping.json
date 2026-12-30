@@ -7,6 +7,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 4.8,
       "move": [
         "run_1"
       ],
@@ -30,6 +31,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 10,
       "move": [
         "move_run_1"
       ],
@@ -54,6 +56,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 8.8,
       "move": [
         "run_1"
       ],
@@ -78,6 +81,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 10.1,
       "move": [
         "run_1"
       ],
@@ -100,6 +104,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 3.8,
       "move": [
         "run_1"
       ],
@@ -122,6 +127,7 @@
         "sb_idle_2",
         "sb_idle_3"
       ],
+      "moveSpeed": 7.5,
       "move": [
         "sb_move_run"
       ],
@@ -145,6 +151,7 @@
         "bm_idle_2",
         "bm_idle_3"
       ],
+      "moveSpeed": 6.5,
       "move": [
         "bm_move_run"
       ],
@@ -167,6 +174,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 9.6,
       "move": [
         "move_run_1"
       ],
@@ -191,6 +199,7 @@
         "idle_pistol_2",
         "idle_pistol_3"
       ],
+      "moveSpeed": 9.7,
       "move": [
         "run_pistol"
       ],
@@ -216,6 +225,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 9.7,
       "move": [
         "run_1"
       ],
@@ -236,6 +246,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 5.9,
       "move": [
         "move_run_1",
         "move_run_2"
@@ -259,6 +270,7 @@
         "idle-3",
         "idle-4"
       ],
+      "moveSpeed": 3,
       "move": [
         "run",
         "run 2",
@@ -281,6 +293,7 @@
         "idle_1",
         "idle_2"
       ],
+      "moveSpeed": 3,
       "move": [
         "run_1"
       ],
@@ -325,6 +338,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 8.2,
       "move": [
         "daemon_hammer_run_1"
       ],
@@ -347,6 +361,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 9.5,
       "move": [
         "run_1"
       ],
@@ -364,6 +379,7 @@
     },
     "herald": {
       "source": "herald",
+      "moveSpeed": 3,
       "move": [
         "move"
       ],
@@ -389,6 +405,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 11.3,
       "move": [
         "move_run_1"
       ],
@@ -410,6 +427,7 @@
       "idle": [
         "idle_1"
       ],
+      "moveSpeed": 4.8,
       "move": [
         "run_1"
       ],
