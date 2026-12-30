@@ -13,11 +13,21 @@ skirmish lobby, playing on the Space Marines rules. Skirmish; online play is exp
 
 | Commander | Rules of | |
 |---|---|---|
-| Fulgrim | `unit_spm_primarch_lion` | The Phoenician, Daemon Primarch of Slaanesh (Primarch rules). |
 | Lord Exultant | `unit_spm_termcptuniq_default` | Seeks the perfect duel (Terminator Captain rules). |
 | Sorcerer of Slaanesh | `unit_spm_chflibruniq_default` | Whispers and warpfire (Chief Librarian rules). |
 | Herald of Slaanesh | `unit_spm_chaplainuniq_default` | Leads the dance (Chaplain rules). |
 | Lord Kakophonist | `unit_spm_phoboscptuniq_default` | Conducts the wall of sound (Phobos Captain rules). |
+
+### Fulgrim: bought during the match
+
+The Phoenician, Daemon Primarch of Slaanesh (Primarch rules, `unit_spm_primarch_lion`).
+
+He is not on the lobby's commander list. Pick one of the commanders above; in the match your headquarters, the Desecrated Stronghold,
+sells Fulgrim too, so you can have both on the field, one of each. He costs 700 requisition and 60 power and takes 45 seconds. If he
+falls, you can buy him again for the same price (is the headquarters still selected, select something else first, or his button does
+not show). Computer players do not get him yet.
+
+This comes with the first release after plugin 0.4.7. In the downloads up to then Fulgrim is the first commander on the lobby's list.
 
 ## Units
 

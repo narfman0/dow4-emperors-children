@@ -30,6 +30,7 @@
    "donor": "unit_spm_primarch_lion",
    "name": "Fulgrim",
    "card": "fulgrim",
+   "primarch": true,
    "blurb": "The Phoenician, Daemon Primarch of Slaanesh (Primarch rules)."
   },
   {
