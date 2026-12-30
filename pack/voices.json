@@ -28,13 +28,13 @@
    "terminators"
   ],
   "_outrider": [
-   "biker"
+   "daemons/daemonette"
   ],
   "_dreadnoughtrdm": [
    "dreadnought"
   ],
   "_invictor": [
-   "dreadnought"
+   "daemons/daemonette"
   ],
   "_gladiator": [
    "chaos_landraider"

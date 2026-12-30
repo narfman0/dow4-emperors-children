@@ -54,6 +54,35 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 | Herald of Slaanesh | `unit_spm_chaplainuniq*` |
 | Lord Kakophonist | `unit_spm_phoboscptuniq*` |
 
+## Abilities
+
+*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Two things make this legion: perfect blades and
+unbearable noise. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and
+sounds are stock. **New** ones are in bold.
+
+| Who | Ability |
+|---|---|
+| Cultists | Shroud of Shadow (unseen from a distance); equipment: Praise the Dark Prince (more Excess) or Combat Elixirs (lost members come back) |
+| Emperor's Children Legionaries | Frag Grenades; **Rapture**: +30 % damage and more armour penetration for 8 s, but 15 % more damage taken |
+| Flawless Blades | **Perfect Stroke**: +25 % damage and far more armour penetration for 8 s |
+| Raptors | Jump Pack Assault |
+| Daemonettes | **Quicksilver** (always on): 20 % less melee damage taken |
+| Noise Marines | **Wall of Noise**: enemies within 45 m are 25 % slower and deal 20 % less damage for 8 s. They are no longer hidden from a distance |
+| Blastmasters | **Shattering Chord**: enemies within 45 m lose armour and take 15 % more damage for 8 s |
+| Chaos Terminators | **Warp Step**: gone, and there again within 45 m |
+| Fiends of Slaanesh | **Stupefying Musk** (always on): enemies within 15 m are 20 % slower and deal 15 % less damage |
+| Sonic Dreadnought | Frag Launcher or Blastmaster: Overcharge; **Fire Frenzy**: 50 % faster attacks for 8 s, but 20 % more damage taken |
+| Seducer | **Fatal Embrace**: kills one member of a squad and heals itself |
+| Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
+| Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
+| Fulgrim | Daemonic Roar, Daemonic Charge; **Phoenician's Perfection** (always on): Emperor's Children near him deal 10 % more damage and are 15 % faster |
+| Lord Exultant | Call to Slaughter; equipment: **Perfect Duel** (one mighty blow that throws back whoever stands around), Maddening Allure, Fire Overwatch |
+| Sorcerer of Slaanesh | Doombolt; equipment: Warp Lightning, Chains of Torment, Warp Shield, Warptime |
+| Herald of Slaanesh | Dance of Excess (always on); equipment: Headlong Dance, Quickening Rhythm, Dazzling Steps |
+| Lord Kakophonist | Killing Note; equipment: **Rising Cacophony** (the army near him attacks 25 % faster for 10 s), Resonance Mine. He is no longer hidden |
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
 ## Buildings
 
 | Emperor's Children | Space Marines building it is a twin of |
