@@ -13,10 +13,10 @@ skirmish lobby, playing on the Space Marines rules. Skirmish; online play is exp
 
 | Commander | Rules of | |
 |---|---|---|
-| Lord Exultant | `unit_spm_termcptuniq_default` | Seeks the perfect duel (Terminator Captain rules). |
-| Sorcerer of Slaanesh | `unit_spm_chflibruniq_default` | Whispers and warpfire (Chief Librarian rules). |
-| Herald of Slaanesh | `unit_spm_chaplainuniq_default` | Leads the dance (Chaplain rules). |
-| Lord Kakophonist | `unit_spm_phoboscptuniq_default` | Conducts the wall of sound (Phobos Captain rules). |
+| Lord Exultant | `unit_spm_termcptuniq_default` | Seeks the perfect duel. |
+| Sorcerer of Slaanesh | `unit_spm_chflibruniq_default` | Whispers and warpfire. |
+| Herald of Slaanesh | `unit_spm_chaplainuniq_default` | Leads the dance. |
+| Lord Kakophonist | `unit_spm_phoboscptuniq_default` | Conducts the wall of sound. |
 
 ### Fulgrim: bought during the match
 

@@ -31,35 +31,35 @@
    "name": "Fulgrim",
    "card": "fulgrim",
    "primarch": true,
-   "blurb": "The Phoenician, Daemon Primarch of Slaanesh (Primarch rules)."
+   "blurb": "The Phoenician, Daemon Primarch of Slaanesh."
   },
   {
    "id": "unit_emc_lord",
    "donor": "unit_spm_termcptuniq_default",
    "name": "Lord Exultant",
    "card": "lord",
-   "blurb": "Seeks the perfect duel (Terminator Captain rules)."
+   "blurb": "Seeks the perfect duel."
   },
   {
    "id": "unit_emc_sorcerer",
    "donor": "unit_spm_chflibruniq_default",
    "name": "Sorcerer of Slaanesh",
    "card": "sorcerer",
-   "blurb": "Whispers and warpfire (Chief Librarian rules)."
+   "blurb": "Whispers and warpfire."
   },
   {
    "id": "unit_emc_herald",
    "donor": "unit_spm_chaplainuniq_default",
    "name": "Herald of Slaanesh",
    "card": "herald",
-   "blurb": "Leads the dance (Chaplain rules)."
+   "blurb": "Leads the dance."
   },
   {
    "id": "unit_emc_kakophonist",
    "donor": "unit_spm_phoboscptuniq_default",
    "name": "Lord Kakophonist",
    "card": "kakophonist",
-   "blurb": "Conducts the wall of sound (Phobos Captain rules)."
+   "blurb": "Conducts the wall of sound."
   }
  ],
  "resource": {

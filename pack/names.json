@@ -4,7 +4,11 @@
   "unit_emc_lord_name": "Lord Exultant",
   "unit_emc_sorcerer_name": "Sorcerer of Slaanesh",
   "unit_emc_herald_name": "Herald of Slaanesh",
-  "unit_emc_kakophonist_name": "Lord Kakophonist"
+  "unit_emc_kakophonist_name": "Lord Kakophonist",
+  "upg_emc_intercessor_grenade_ability_title": "Frag Grenades",
+  "context_menu_tooltip_buff_emc_phoboscptuniq_ranged_damage_taken_title": "Mark for Death",
+  "context_menu_tooltip_buff_spm_phoboscptuniq_ranged_damage_taken_title": "Mark for Death",
+  "context_menu_tooltip_reservepreparationtimebuffcomponentdata_label": "Redeployment Time"
  },
  "prefixes": {
   "unit_emc_infiltrat": "Cultists",
@@ -196,132 +200,148 @@
   "res_emc_walker_toughness_1": "Dreadnought Hide",
   "res_emc_walkers_health_1": "Dreadnought Frame I",
   "res_emc_walkers_health_2": "Dreadnought Frame II",
-  "res_emc_weaponbuff_flamethrowers_1": "Warpflame"
+  "res_emc_weaponbuff_flamethrowers_1": "Warpflame",
+  "abi_emc_asintercessor_rocketjump": "Jump Pack Assault",
+  "res_emc_vanguard_armor_1": "Numbed Nerves",
+  "abi_emc_general_grenade_throw": "Frag Grenades",
+  "upg_emc_phoboscptuniq_strategist": "Grand Crescendo",
+  "abi_emc_dreadnought_fragstorm_attack": "Frag Launcher",
+  "unit_emc_chflibribase_default": "Sorcerer of Slaanesh",
+  "abi_emc_dreadnought_rocketlauncher_attack": "Havoc Launcher",
+  "abi_emc_phoboscptuniq_solo_sniper_buff": "Killing Shot: Honed",
+  "abi_emc_phoboscptuniq_global_offense_cp_buff": "Grand Crescendo",
+  "abi_emc_invictor_fragstorm_attack": "Frag Launcher",
+  "unit_emc_droppod_stormbolter": "Dreadclaw",
+  "abi_emc_repulsorexec_fragstorm_attack": "Frag Launcher",
+  "abi_emc_repulsorexec_rocketlauncher_attack": "Havoc Launcher",
+  "abi_emc_termcptuniq_attach_buff": "Lord's Retinue",
+  "abi_emc_termcptuniq_attach_character_buff": "Lord's Retinue",
+  "abi_emc_phoboscptuniq_attach_character_buff": "Champion's Warband",
+  "abi_emc_phoboscptuniq_attach_character": "Champion's Warband",
+  "abi_emc_termcptuniq_attach_character": "Lord's Retinue",
+  "abi_emc_chflibruniq_attach_buff": "Sorcerer's Coven",
+  "abi_emc_phoboscptuniq_attach_buff": "Champion's Warband",
+  "upg_emc_phoboscptuniq_weapon_debuff": "Sonic Bolt Pistol",
+  "abi_emc_chflibruniq_attach_character": "Sorcerer's Coven",
+  "abi_emc_phoboscptuniq_attach_buff_stealth": "Warband: Shrouded",
+  "abi_emc_phoboscptuniq_shot_plasma": "Combi-plasma: Overcharge",
+  "abi_emc_termcptuniq_offense_debuff": "Maddening Allure",
+  "abi_emc_termcptuniq_emergencyreserve": "Warp Withdrawal",
+  "abi_emc_dreadnoughtrdm_macroplasma_overcharge": "Plasma Destroyer Overcharge",
+  "abi_emc_repulsorexec_plasmainci_overcharge": "Plasma Destroyer Overcharge",
+  "abi_emc_phoboscptuniq_shot_plasma_test": "Combi-plasma: Overcharge",
+  "abi_emc_infiltrat_restore_model_buff": "Combat Elixirs",
+  "abi_emc_infiltrator_restore_model": "Combat Elixirs",
+  "abi_emc_chflibruniq_attach_buff_boost": "Coven: Warp Fury",
+  "abi_emc_chaplainuniq_attach_character": "Bearer's Congregation",
+  "upg_emc_termcptuniq_debuff_damage": "Maddening Allure",
+  "upg_emc_termcptuniq_emergencyreserve": "Warp Withdrawal",
+  "upg_emc_termcptuniq_aoc": "Pain Is Pleasure",
+  "abi_emc_termcptuniq_attach_buff_toughness": "Retinue: Hardened",
+  "upg_emc_termcptuniq_boost_defense": "Perfect Parry",
+  "upg_emc_termcptuniq_boost_offense": "Flawless Strikes",
+  "res_emc_aoc_boost_1": "Burning Desire",
+  "abi_emc_gladiator_rocketlauncher_attack": "Havoc Launcher",
+  "abi_emc_chaplainuniq_attach_buff": "Bearer's Congregation",
+  "abi_emc_chaplainuniq_attackers_debuff": "Aura of Dread",
+  "abi_emc_chaplainuniq_aura_aoc": "Dance of Excess",
+  "abi_emc_chaplainuniq_boost_charge": "Litany of Wrath",
+  "abi_emc_chaplainuniq_boost_delaydeath": "Litany of Defiance",
+  "abi_emc_chaplainuniq_lowhpbonus": "Bloodied Fervour",
+  "abi_emc_termcptuniq_aoc_onhit_new": "Pain Is Pleasure",
+  "upg_emc_chaplainuniq_aura_aoc": "Dance of Excess",
+  "upg_emc_infiltrat_restore_model": "Combat Elixirs",
+  "abi_emc_termcptuniq_boost_defense": "Perfect Parry",
+  "abi_emc_termcptuniq_boost_offense": "Flawless Strikes",
+  "abi_emc_lion_passive": "Phoenician's Perfection",
+  "abi_emc_asintercessorsgt_plasma_supercharge": "Champion: Overcharged Plasma",
+  "abi_emc_asintercessorsgt_plasma_overcharge": "Champion: Overcharged Plasma",
+  "abi_emc_intercessorsgt_plasma_overcharge": "Champion: Overcharged Plasma"
+ },
+ "keep": [
+  "Fire Overwatch",
+  "Lightning Deployment",
+  "Reinforced Bulwarks",
+  "War-Tempered Artifice",
+  "Primarch"
+ ],
+ "weapons": {
+  "listeningpost2": "Heavy Bolter",
+  "listeningpost3": "Reaper Autocannon",
+  "stormbolter": "Combi-bolter"
  },
  "words": [
-  [
-   "Invictor Tactical Warsuit Squad",
-   "Seducer"
-  ],
-  [
-   "Redemptor Dreadnought Squad",
-   "Sonic Dreadnought"
-  ],
-  [
-   "Assault Intercessor Squad",
-   "Flawless Blades"
-  ],
-  [
-   "Invictor Tactical Warsuit",
-   "Seducer"
-  ],
-  [
-   "Bladeguard Veteran Squad",
-   "Daemonettes"
-  ],
-  [
-   "Redemptor Dreadnought",
-   "Sonic Dreadnought"
-  ],
-  [
-   "Assault Intercessor",
-   "Flawless Blades"
-  ],
-  [
-   "Bladeguard Veteran",
-   "Daemonettes"
-  ],
-  [
-   "Infiltrator Squad",
-   "Cultists"
-  ],
-  [
-   "Intercessor Squad",
-   "Emperor's Children Legionaries"
-  ],
-  [
-   "Thunderhawk Relay",
-   "Warp Gate"
-  ],
-  [
-   "Hammerfall Bunker",
-   "Hellfire Tower"
-  ],
-  [
-   "Eliminator Squad",
-   "Noise Marines"
-  ],
-  [
-   "Eradicator Squad",
-   "Blastmasters"
-  ],
-  [
-   "Terminator Squad",
-   "Chaos Terminators"
-  ],
-  [
-   "Tarantula Turret",
-   "Heavy Bolter Turret"
-  ],
-  [
-   "Chapel Barracks",
-   "Chaos Temple"
-  ],
-  [
-   "Space Marines",
-   "Emperor's Children"
-  ],
-  [
-   "Auspex Shrine",
-   "Listening Post"
-  ],
-  [
-   "Space Marine",
-   "Emperor's Child"
-  ],
-  [
-   "Chapter Keep",
-   "Desecrated Stronghold"
-  ],
-  [
-   "Infiltrator",
-   "Cultists"
-  ],
-  [
-   "Intercessor",
-   "Emperor's Children Legionaries"
-  ],
-  [
-   "Eliminator",
-   "Noise Marines"
-  ],
-  [
-   "Eradicator",
-   "Blastmasters"
-  ],
-  [
-   "Terminator",
-   "Chaos Terminators"
-  ],
-  [
-   "Strategium",
-   "Sacrificial Circle"
-  ],
-  [
-   "Drop Pod",
-   "Dreadclaw"
-  ],
-  [
-   "Chapter",
-   "Warband"
-  ],
-  [
-   "Armoury",
-   "Machine Pit"
-  ],
-  [
-   "Sanctum",
-   "Daemon Pit"
-  ]
+  ["Supercharge Macro Plasma Incinerator", "Plasma Destroyer Overcharge"],
+  ["Twin Heavy Onslaught Gatling Cannon", "Heavy Bolter"],
+  ["Invictor Tactical Warsuit Squad", "Seducer"],
+  ["Redemptor Dreadnought Squad", "Sonic Dreadnought"],
+  ["Repulsor Executioner Squad", "Chaos Land Raider"],
+  ["Assault Intercessor Squad", "Flawless Blades"],
+  ["Invictor Tactical Warsuit", "Seducer"],
+  ["Supercharge Plasma Pistol", "Champion: Overcharged Plasma"],
+  ["Fragstorm Grenade Barrage", "Frag Launcher"],
+  ["Bladeguard Veteran Squad", "Daemonettes"],
+  ["Special Issue Ammunition", "Killing Shot"],
+  ["Supercharge Combi-Plasma", "Combi-plasma: Overcharge"],
+  ["Gladiator Valiant Squad", "Chaos Vindicator"],
+  ["Gladiator Reaper Squad", "Chaos Predator"],
+  ["Chief Librarian Squads", "Sorcerers of Slaanesh"],
+  ["Redemptor Dreadnought", "Sonic Dreadnought"],
+  ["Chief Librarian Squad", "Sorcerer of Slaanesh"],
+  ["Storm Bolter Drop Pod", "Dreadclaw"],
+  ["Repulsor Executioner", "Chaos Land Raider"],
+  ["Company Master Squad", "Lord Exultant"],
+  ["Assault Intercessor", "Flawless Blades"],
+  ["Bladeguard Veteran", "Daemonettes"],
+  ["a Terminator Squad", "Chaos Terminators"],
+  ["Space Marine units", "Emperor's Children units"],
+  ["Infiltrator Squad", "Cultists"],
+  ["Intercessor Squad", "Emperor's Children Legionaries"],
+  ["Thunderhawk Relay", "Warp Gate"],
+  ["Hammerfall Bunker", "Hellfire Tower"],
+  ["Gladiator Valiant", "Chaos Vindicator"],
+  ["Eliminator Squad", "Noise Marines"],
+  ["Eradicator Squad", "Blastmasters"],
+  ["Terminator Squad", "Chaos Terminators"],
+  ["Tarantula Turret", "Heavy Bolter Turret"],
+  ["Gladiator Reaper", "Chaos Predator"],
+  ["Chief Librarians", "Sorcerers of Slaanesh"],
+  ["an Auspex Shrine", "a Listening Post"],
+  ["Chapel Barracks", "Chaos Temple"],
+  ["Emperor's Wrath", "Doombolt: Warp Lightning"],
+  ["Outrider Squads", "Fiends of Slaanesh"],
+  ["Chief Librarian", "Sorcerer of Slaanesh"],
+  ["Chaplain Squads", "Heralds of Slaanesh"],
+  ["Power Generator", "Plasma Generator"],
+  ["Outrider Squad", "Fiends of Slaanesh"],
+  ["Company Master", "Lord Exultant"],
+  ["Chaplain Squad", "Herald of Slaanesh"],
+  ["Twin Las-Talon", "Reaper Autocannon"],
+  ["Space Marines", "Emperor's Children"],
+  ["Auspex Shrine", "Listening Post"],
+  ["A Thunderhawk", "A Heldrake"],
+  ["Captain Squad", "Lord Kakophonist"],
+  ["Space Marine", "Emperor's Child"],
+  ["Chapter Keep", "Desecrated Stronghold"],
+  ["Storm Bolter", "Combi-bolter"],
+  ["Infiltrator", "Cultists"],
+  ["Intercessor", "Emperor's Children Legionaries"],
+  ["Eliminator", "Noise Marines"],
+  ["Eradicator", "Blastmasters"],
+  ["Terminator", "Chaos Terminators"],
+  ["Strategium", "Sacrificial Circle"],
+  ["an Armoury", "a Machine Pit"],
+  ["Gladiator", "Chaos Predator and Chaos Vindicator"],
+  ["Outriders", "Fiends of Slaanesh"],
+  ["Chaplains", "Heralds of Slaanesh"],
+  ["Armouries", "Machine Pits"],
+  ["Drop Pod", "Dreadclaw"],
+  ["Outrider", "Fiends of Slaanesh"],
+  ["Chaplain", "Herald of Slaanesh"],
+  ["Chapter", "Warband"],
+  ["Armoury", "Machine Pit"],
+  ["Sanctum", "Daemon Pit"],
+  ["Captain", "Lord Kakophonist"],
+  ["Smite", "Doombolt"]
  ]
 }
