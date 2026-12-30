@@ -56,8 +56,8 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Two things make this legion: perfect blades and
-unbearable noise. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and
+*Tested in matches, not in a release yet; it needs a shared plugin newer than 0.4.7.* Two things make this legion: perfect blades and
+unbearable noise. Each ability was seen working, and computer players use them. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and
 sounds are stock. **New** ones are in bold.
 
 | Who | Ability |
@@ -82,6 +82,10 @@ sounds are stock. **New** ones are in bold.
 | Lord Kakophonist | Killing Note; equipment: **Rising Cacophony** (the army near him attacks 25 % faster for 10 s), Resonance Mine. He is no longer hidden |
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
+![Wargear of Kakophonist, Herald and Dreadnought; research; Lord Exultant, Legionaries, Noise Marines](docs/panels.jpg)
+
+The Sonic Dreadnought's sonic blaster and blastmaster, and the other bought weapons, do not show on the models yet; they still carry their old guns.
 
 ## Buildings
 
@@ -173,4 +177,4 @@ is by KING Art Games.
   In the Army Painter he keeps his own colours in every scheme.
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
-Not tested: playing it by hand, the HUD colour, voices by ear, animations judged in motion, stratagem and ability names on screen, other maps, matches between two Chaos factions.
+Not tested: playing it by hand, voices by ear, animations judged in motion, other maps, matches between two Chaos factions.
