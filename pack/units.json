@@ -17,7 +17,6 @@
   "abi_emc_fire_frenzy": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_dreadnoughtrdm"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0.5}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.2]]},
   "abi_spm_invictor_fragstorm_attack": {"like": "abi_ork_bbosssquiguniq_squigbite", "range": 12, "cooldown": 50, "auto": "ranged_damage_model_count_prio"},
   "abi_emc_smoke_launchers": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]]},
-  "abi_spm_lion_battlecry": {"buff": {"IncomingDamageMultiplier": -0.5}, "_comment": "-0.8 as it stands. Shares of damage taken add up: near Fulgrim a tank behind Smoke Launchers (-0.35) and hidden or retreating units (-0.3) took no damage at all"},
   "abi_emc_phoenicians_perfection": {"like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0.1, "IncomingDamageMultiplier": 0}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.15]]},
   "abi_spm_termcptuniq_emergencyreserve": {"like": "abi_nec_skorpekhlduniq_stunattack", "range": 8, "cooldown": 35, "auto": "ranged_damage_health_prio"},
   "abi_spm_chaplainuniq_charge": {"auto": "general_charge"},

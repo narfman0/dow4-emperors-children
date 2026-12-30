@@ -75,7 +75,7 @@ sounds are stock. **New** ones are in bold.
 | Seducer | **Fatal Embrace**: kills one member of a squad and heals itself |
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
-| Fulgrim | Daemonic Roar: everybody within 30 m deals 75 % more damage and takes 50 % less for 15 s; Daemonic Charge; **Phoenician's Perfection** (always on): Emperor's Children near him deal 10 % more damage and are 15 % faster |
+| Fulgrim | Daemonic Roar: everybody within 30 m deals 75 % more damage and takes 80 % less for 15 s; Daemonic Charge; **Phoenician's Perfection** (always on): Emperor's Children near him deal 10 % more damage and are 15 % faster |
 | Lord Exultant | Call to Slaughter; equipment: **Perfect Duel** (one mighty blow that throws back whoever stands around), Maddening Allure, Fire Overwatch |
 | Sorcerer of Slaanesh | Doombolt; equipment: Warp Lightning, Chains of Torment, Warp Shield, Warptime |
 | Herald of Slaanesh | Dance of Excess (always on); equipment: Headlong Dance, Quickening Rhythm, Dazzling Steps |
