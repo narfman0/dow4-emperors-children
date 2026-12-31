@@ -57,6 +57,9 @@ get him.
 | Herald of Slaanesh | `unit_spm_chaplainuniq*` |
 | Lord Kakophonist | `unit_spm_phoboscptuniq*` |
 
+**Not in 0.6.0:** Tormentors are on sale, in the Chaos Temple beside the Emperor's Children Legionaries: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
 ## Abilities
 
 *New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Two things make this legion: perfect blades and
@@ -67,6 +70,7 @@ sounds are stock. **New** ones are in bold.
 |---|---|
 | Cultists | Shroud of Shadow (unseen from a distance); equipment: Praise the Dark Prince (more Excess) or Combat Elixirs (lost members come back) |
 | Emperor's Children Legionaries | Frag Grenades; **Rapture**: +30 % damage and more armour penetration for 8 s, but 15 % more damage taken |
+| Tormentors (not in 0.6.0) | Frag Grenades; **Rapture** |
 | Flawless Blades | **Perfect Stroke**: +25 % damage and far more armour penetration for 8 s |
 | Raptors | Jump Pack Assault |
 | Daemonettes | **Quicksilver** (always on): 20 % less melee damage taken |

@@ -1,4 +1,5 @@
 {
+  "cards": {"infernus": "flamer"},
   "models": {
     "cultist": {
       "source": "cultist",

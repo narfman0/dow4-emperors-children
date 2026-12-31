@@ -1,5 +1,7 @@
 {
  "names": {
+  "unit_emc_infernus_pyreblaster_role": "Flamer Infantry",
+  "unit_emc_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
   "unit_emc_fulgrim_name": "Fulgrim",
   "unit_emc_lord_name": "Lord Exultant",
   "unit_emc_sorcerer_name": "Sorcerer of Slaanesh",
