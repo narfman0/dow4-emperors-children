@@ -50,7 +50,7 @@ get him.
 | Seducer | `unit_spm_invictor*` |
 | Chaos Predator | `unit_spm_gladiator_reaper*` |
 | Chaos Vindicator | `unit_spm_gladiator_valiant*` |
-| Chaos Land Raider | `unit_spm_repulsorexec*` |
+| Chaos Land Raider (carries two squads) | `unit_spm_repulsorexec*` |
 | Fulgrim | `unit_spm_primarch*` |
 | Lord Exultant | `unit_spm_termcptuniq*` |
 | Sorcerer of Slaanesh | `unit_spm_chflibruniq*` |
@@ -59,6 +59,13 @@ get him.
 
 **Not in 0.6.0:** Tormentors are on sale, in the Chaos Temple beside the Emperor's Children Legionaries: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
 them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
+## Transports
+
+Not in 0.6.0. The Chaos Land Raider carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+"Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
+its passengers are thrown out with 40 % less health. Vehicles, walkers, Fiends of Slaanesh and Fulgrim stay outside. The computer player
+does not load its transports.
 
 ## Abilities
 

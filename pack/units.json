@@ -1,6 +1,6 @@
 {
  "units": [
-  {"id": "unit_emc_fulgrim", "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90},
+  {"id": "unit_emc_fulgrim", "boards": false, "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90},
   {"id": "unit_emc_lord", "donor": "unit_spm_termcptuniq_default"},
   {"id": "unit_emc_sorcerer", "donor": "unit_spm_chflibruniq_default"},
   {"id": "unit_emc_herald", "donor": "unit_spm_chaplainuniq_default"},
@@ -38,10 +38,10 @@
   "unit_spm_dreadnoughtrdm": {"hp": 1.05, "damage": 1.1, "speed": 0.95},
   "unit_spm_invictor": {"hp": 1.4, "damage": 1.2, "speed": 0.9, "cost": 1.4},
   "unit_spm_gladiator_valiant": {"hp": 0.9, "damage": 1.15},
-  "unit_spm_repulsorexec": {"hp": 1.1, "speed": 0.9, "cost": 1.1},
+  "unit_spm_repulsorexec": {"hp": 1.1, "speed": 0.9, "cost": 1.1, "transport": {"squads": 2}},
   "unit_spm_intercessor": {"speed": 1.05, "damage": 1.05},
   "unit_spm_asintercessor": {"hp": 1.0, "speed": 1.2, "damage": 1.25, "cost": 1.2},
-  "unit_spm_outrider": {"hp": 1.1, "speed": 0.95, "damage": 1.2, "cost": 1.1},
+  "unit_spm_outrider": {"hp": 1.1, "speed": 0.95, "damage": 1.2, "cost": 1.1, "boards": false},
   "unit_spm_eradic": {"damage": 1.1, "cost": 1.1},
   "unit_spm_eliminator": {"stealth": false},
   "unit_spm_phoboscptuniq": {"stealth": false}
