@@ -85,7 +85,7 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 
 ![Wargear of Kakophonist, Herald and Dreadnought; research; Lord Exultant, Legionaries, Noise Marines](docs/panels.jpg)
 
-The Sonic Dreadnought's sonic blaster and blastmaster, and the other bought weapons, do not show on the models yet; they still carry their old guns.
+The Sonic Dreadnought has a sonic blaster and, bought, a blastmaster. The Noise Marines, the Terminators, the Lord Exultant and the Lord Kakophonist carry the weapon you buy for them, too.
 
 ## Buildings
 

@@ -286,7 +286,12 @@
      "die_1",
      "die_2"
     ]
-   }
+   },
+   "keys": [
+    "spm_eliminator_lasfusil*",
+    "mod_spm_eliminator_lasfusil*",
+    "emc_eliminator_lasfusil*"
+   ]
   },
   "noise_champion": {
    "source": "noise_marine_champion",
@@ -663,7 +668,7 @@
    "donor": [
     "dreadnoughtrdm"
    ],
-   "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_autocannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_autocannon,die_1",
+   "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_sonic_blaster --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_autocannon,die_1",
    "mapping": {
     "height": 5.8,
     "idle": [
@@ -684,7 +689,7 @@
     "die": [
      "die_1"
     ],
-    "_note": "plain hull (vis_master), left claw, right autocannon; built box 3.71 with the icon on the hull"
+    "_note": "plain hull (vis_master), left claw, right sonic blaster with the autocannon's firing clip"
    }
   },
   "predator": {
@@ -1201,6 +1206,204 @@
     "idle": [],
     "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
    }
+  },
+  "terminator_autocannon": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_noize",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "reaper_autocannon",
+    "slaanesh_powersword"
+   ],
+   "mapping": {
+    "height": 4.71,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_autocannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Terminator with the autocannon he bought; it hangs below his feet, so the height is raised to keep him his size"
+   },
+   "keys": [
+    "spm_terminator_assaultcannon*",
+    "mod_spm_terminator_assaultcannon*",
+    "emc_terminator_assaultcannon*"
+   ]
+  },
+  "terminator_flamer": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_noize",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "weapon_combi_flamer",
+    "slaanesh_powersword"
+   ],
+   "mapping": {
+    "height": 3.2,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Terminator with the flamer he bought"
+   },
+   "keys": [
+    "spm_terminator_hvyflamer*",
+    "mod_spm_terminator_hvyflamer*",
+    "emc_terminator_hvyflamer*"
+   ]
+  },
+  "dreadnought_blastmaster": {
+   "source": "chaos_dreadnought",
+   "donor": [],
+   "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_blastmaster --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_autocannon,die_1",
+   "mapping": {
+    "height": 5.8,
+    "idle": [
+     "idle_1"
+    ],
+    "moveSpeed": 4.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "weapon_r_fire_autocannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Dreadnought with the blastmaster it bought; it has no firing clip of its own and takes the autocannon's"
+   },
+   "keys": [
+    "spm_dreadnoughtrdm_plasmainci*",
+    "mod_spm_dreadnoughtrdm_plasmainci*",
+    "emc_dreadnoughtrdm_plasmainci*"
+   ]
+  },
+  "lord_plasma": {
+   "source": "chaos_lord_slaanesh",
+   "donor": [],
+   "hide": [
+    "chaos_bolt_pistol",
+    "combat_drugs"
+   ],
+   "mapping": {
+    "height": 3.3,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "moveSpeed": 8.2,
+    "move": [
+     "daemon_hammer_run_1"
+    ],
+    "melee": [
+     "daemon_hammer_melee_1",
+     "daemon_hammer_melee_2",
+     "daemon_hammer_melee_3"
+    ],
+    "fire": [
+     "fire"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Lord with the plasma pistol he bought"
+   },
+   "keys": [
+    "spm_termcptuniq_assaultcannon*",
+    "mod_spm_termcptuniq_assaultcannon*",
+    "emc_termcptuniq_assaultcannon*"
+   ]
+  },
+  "kakophonist_plasma": {
+   "source": "noise_marine_champion",
+   "donor": [],
+   "show": [
+    "siren_mask",
+    "helmet_2",
+    "powerclaw_1",
+    "chaos_plasma_pistol",
+    "space_marine_shoulder_pad_l",
+    "space_marine_shoulder_pad_r",
+    "backpack",
+    "calf_spike",
+    "aspiring_champion_torso",
+    "front_cloth_1"
+   ],
+   "mapping": {
+    "height": 3.2,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "moveSpeed": 11.3,
+    "move": [
+     "move_run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "doom_siren"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ],
+    "_note": "the Kakophonist with the plasma pistol he bought"
+   },
+   "keys": [
+    "spm_phoboscptuniq_combiplasma*",
+    "mod_spm_phoboscptuniq_combiplasma*",
+    "emc_phoboscptuniq_combiplasma*"
+   ]
   }
  }
 }
