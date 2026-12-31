@@ -1,8 +1,8 @@
 {
   "_comment": "Emperor's Children: duellists in front, noise behind. Flawless Blades, Daemonettes, Noise Marines.",
   "phases": [
-    {"cultists": 1, "blades": 0.6, "legion": 0.6},
-    {"blades": 1, "legion": 0.6, "tormentors": 0.5},
+    {"cultists": 1.4, "blades": 0.6, "legion": 0.5},
+    {"blades": 1, "legion": 0.9, "tormentors": 0.5},
     {"blades": 1, "legion": 0.5, "tormentors": 0.4, "daemonettes": 0.5, "blast": 0.3},
     {"blades": 0.4, "legion": 0.2, "tormentors": 0.2, "noise": 1, "daemonettes": 1, "blast": 0.7, "fiends": 0.5, "terminators": 0.3, "seducer": 0.5},
     {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15},
@@ -15,7 +15,7 @@
     "court": {"daemonettes": 1.5, "fiends": 1, "seducer": 1.4},
     "perfection": {"blades": 1, "terminators": 1.4, "raider": 1, "daemonettes": 0.8}
   },
-  "army": [[2, 4], [3, 5], [4, 7], [6, 8], [7, 9], [9, 11], [11, 13]],
+  "army": [[2, 4], [3, 5], [4, 7], [5, 7], [7, 9], [9, 11], [11, 13]],
   "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
   "income": [[0, 0], [450, 15], [550, 25], [650, 35], [780, 45], [900, 55], [1050, 60]],
   "build": [
@@ -53,5 +53,20 @@
     "sonic": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
     "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  },
+  "wargear": {
+    "noise": ["upg_spm_eradic_heavymeltarifle", "upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame", "upg_spm_eliminator_lasfusil", "upg_spm_eliminatorsgt_instigatorcarbine"],
+    "court": ["upg_spm_eradic_heavymeltarifle"],
+    "perfection": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer", "upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame"]
+  },
+  "research": {
+    "noise": ["res_spm_resistance_meleedamage_1", "res_spm_advancedprod_damage_1", "res_spm_veterancy_common_1", "res_spm_conquerspeed_1", "res_spm_tank_invulsave_1", "res_spm_aoc_boost_1", "res_spm_veterancy_production2_1", "res_spm_walker_toughness_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_production3_xp_buff_1", "res_spm_productionspeed_prod1", "res_spm_reservespeed_skipmarker_1", "res_spm_reserve_slots_1", "res_spm_startingunits_armor_1", "res_spm_vanguard_armor_1", "res_spm_redeployment_slots_1", "res_spm_stealth_strength_1", "res_spm_outrider_meleedamage_1"],
+    "court": ["res_spm_resistance_meleedamage_1", "res_spm_veterancy_common_1", "res_spm_conquerspeed_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_walker_toughness_1", "res_spm_veterancy_production2_1", "res_spm_aoc_boost_1", "res_spm_advancedprod_damage_1", "res_spm_vanguard_armor_1", "res_spm_outrider_meleedamage_1", "res_spm_stealth_strength_1", "res_spm_reservespeed_skipmarker_1", "res_spm_tank_invulsave_1", "res_spm_productionspeed_prod1", "res_spm_reserve_slots_1", "res_spm_startingunits_armor_1", "res_spm_redeployment_slots_1", "res_spm_production3_xp_buff_1", "res_spm_production2_productionspeed_terminator"],
+    "perfection": ["res_spm_resistance_meleedamage_1", "res_spm_veterancy_common_1", "res_spm_conquerspeed_1", "res_spm_advancedprod_damage_1", "res_spm_tank_invulsave_1", "res_spm_veterancy_production2_1", "res_spm_aoc_boost_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_productionspeed_prod1", "res_spm_reservespeed_skipmarker_1", "res_spm_production2_productionspeed_terminator", "res_spm_reserve_slots_1", "res_spm_production3_xp_buff_1", "res_spm_startingunits_armor_1", "res_spm_redeployment_slots_1", "res_spm_walker_toughness_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1", "res_spm_outrider_meleedamage_1"]
+  },
+  "stratagems": {
+    "noise": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "court": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "perfection": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"]
   }
 }
