@@ -1,10 +1,13 @@
 {
  "units": [
-  {"id": "unit_emc_fulgrim", "donor": "unit_spm_primarch_lion", "cost": 2.0, "time": 1.5},
+  {"id": "unit_emc_fulgrim", "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90},
   {"id": "unit_emc_lord", "donor": "unit_spm_termcptuniq_default"},
   {"id": "unit_emc_sorcerer", "donor": "unit_spm_chflibruniq_default"},
   {"id": "unit_emc_herald", "donor": "unit_spm_chaplainuniq_default"},
   {"id": "unit_emc_kakophonist", "donor": "unit_spm_phoboscptuniq_default", "stealth": false}
+ ],
+ "offers": [
+  {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_emc_fulgrim", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"}
  ],
  "abilities": {
   "abi_emc_rapture": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.3], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 2], ["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]]},
