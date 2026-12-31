@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Emperor's Children** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Skirmish; online play is experimental, read [the warnings](https://github.com/narfman0/dow4-factions#multiplayer-experimental-read-this-first) first.
 
-**Status:** experimental. It loads, shows its own models, and its AI won its check match; nobody has played it by hand yet.
+**Status:** experimental. It loads, shows its own models, and its AI won its check match.
 
 <!-- base -->
 ![Emperor's Children: units and buildings in the game](docs/base.jpg)
@@ -195,4 +195,4 @@ is by KING Art Games.
   In the Army Painter he keeps his own colours in every scheme.
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
-Not tested: playing it by hand, voices by ear, animations judged in motion, other maps, matches between two Chaos factions.
+Not tested: voices by ear, animations judged in motion, other maps, matches between two Chaos factions.
