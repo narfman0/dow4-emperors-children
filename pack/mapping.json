@@ -267,6 +267,7 @@
     },
     "daemonette": {
       "source": "daemonette",
+      "paintedIn": [100, 47, 103, 248, 42, 129, 108, 73, 149],
       "idle": [
         "idle_1",
         "idle_2"
@@ -290,6 +291,7 @@
     },
     "fiend": {
       "source": "fiend",
+      "paintedIn": [100, 47, 103, 248, 42, 129, 108, 73, 149],
       "idle": [
         "idle-2",
         "idle-3",
@@ -319,6 +321,7 @@
     },
     "seducer": {
       "source": "seducer",
+      "paintedIn": [100, 47, 103, 248, 42, 129, 108, 73, 149],
       "idle": [
         "idle_1",
         "idle_2"
@@ -420,6 +423,7 @@
     },
     "herald": {
       "source": "herald",
+      "paintedIn": [100, 47, 103, 248, 42, 129, 108, 73, 149],
       "moveSpeed": 3,
       "move": [
         "move"

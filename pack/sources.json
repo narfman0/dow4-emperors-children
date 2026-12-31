@@ -395,6 +395,7 @@
    ],
    "args": "--show daemonette_body,head_1,hair_long,horns,blade_l,blade_r,cloth_front,forearm_armor_l,forearm_armor_r,upperarm_armor_l,upperarm_armor_r,calf_armor_l,calf_armor_r,thigh_armor_l,thigh_armor_r --clips idle_1,idle_2,move_run_1,move_run_2,melee_attack_1,melee_attack_2,melee_attack_3,die_normal_1,die_normal_2",
    "mapping": {
+    "paintedIn": [100, 47, 103, 248, 42, 129, 108, 73, 149],
     "height": 2.26,
     "idle": [
      "idle_1",
@@ -441,6 +442,7 @@
     "die"
    ],
    "mapping": {
+    "paintedIn": [100, 47, 103, 248, 42, 129, 108, 73, 149],
     "height": 2.8,
     "idle": [
      "idle-2",
@@ -475,6 +477,7 @@
     "invictor"
    ],
    "mapping": {
+    "paintedIn": [100, 47, 103, 248, 42, 129, 108, 73, 149],
     "height": 5.4,
     "idle": [
      "idle_1",
@@ -597,6 +600,7 @@
    ],
    "args": "--clips id,id2,id3,move,mel1,mel2,death",
    "mapping": {
+    "paintedIn": [100, 47, 103, 248, 42, 129, 108, 73, 149],
     "height": 3.4,
     "idle": [
      "id",
