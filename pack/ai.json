@@ -1,0 +1,57 @@
+{
+  "_comment": "Emperor's Children: duellists in front, noise behind. Flawless Blades, Daemonettes, Noise Marines.",
+  "phases": [
+    {"cultists": 1, "blades": 0.6, "legion": 0.6},
+    {"blades": 1, "legion": 0.6, "tormentors": 0.5},
+    {"blades": 1, "legion": 0.5, "tormentors": 0.4, "daemonettes": 0.5, "blast": 0.3},
+    {"blades": 0.4, "legion": 0.2, "tormentors": 0.2, "noise": 1, "daemonettes": 1, "blast": 0.7, "fiends": 0.5, "terminators": 0.3, "seducer": 0.5},
+    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15},
+    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15},
+    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15}
+  ],
+  "lateFrom": 4,
+  "late": {
+    "noise": {"blast": 1.6, "noise": 1, "sonic": 1.6},
+    "court": {"daemonettes": 1.5, "fiends": 1, "seducer": 1.4},
+    "perfection": {"blades": 1, "terminators": 1.4, "raider": 1, "daemonettes": 0.8}
+  },
+  "army": [[2, 4], [3, 5], [4, 7], [6, 8], [7, 9], [9, 11], [11, 13]],
+  "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
+  "income": [[0, 0], [450, 15], [550, 25], [650, 35], [780, 45], [900, 55], [1050, 60]],
+  "build": [
+    ["bdg_spm_production1_s1"],
+    ["bdg_spm_production1_s1"],
+    ["bdg_spm_production1_s1", "bdg_spm_production3_s1"],
+    ["bdg_spm_production1_s1", "bdg_spm_production3_s1", "bdg_spm_researchcenter_s1"],
+    null,
+    null,
+    null
+  ],
+  "buildingUpgrades": [
+    null,
+    null,
+    null,
+    ["upg_spm_production1_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1", "upg_spm_production2_upgrade1"],
+    ["upg_spm_production1_upgrade1", "upg_spm_production3_upgrade1", "upg_spm_production2_upgrade1"]
+  ],
+  "forts": {
+    "bdg_spm_turretsmall_base_s1": [2, 3, 3, 4, 4, 4, 4]
+  },
+  "lists": {
+    "cultists": {"tier": 0, "units": {"unit_spm_infiltrat_boltcarbine_default": 1}},
+    "blades": {"tier": 0, "units": {"unit_spm_asintercessor_chainswd_default": 1}},
+    "legion": {"tier": 0, "units": {"unit_spm_intercessor_boltrifle_default": 1}},
+    "tormentors": {"tier": 0, "units": {"unit_spm_infernus_pyreblaster": 1}},
+    "noise": {"tier": 1, "units": {"unit_spm_eliminator_boltsniper_default": 1, "unit_spm_asintercessor_chainswd_default": [1, 2]}},
+    "blast": {"tier": 1, "units": {"unit_spm_eradic_meltarifle_default": 2}},
+    "daemonettes": {"tier": 1, "units": {"unit_spm_bladeguard_default": 2}},
+    "fiends": {"tier": 1, "units": {"unit_spm_outrider_standard_default": 1}},
+    "terminators": {"tier": 1, "units": {"unit_spm_terminator_stormbolter_default": 1}},
+    "seducer": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
+    "sonic": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
+    "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
+    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  }
+}
