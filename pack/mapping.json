@@ -309,7 +309,12 @@
         "die"
       ],
       "height": 2.8,
-      "fire": []
+      "fire": [],
+      "muzzle": {
+        "eff_R_bolterpistol": ["shekrarmpalm", 0.6736, 1.575, 1.768],
+        "eff_R_gun": ["shekrarmpalm", 0.6736, 1.575, 1.768],
+        "eff_L_gun": ["sheklarmpalm", -0.9455, 1.535, 1.298]
+      }
     },
     "seducer": {
       "source": "seducer",
@@ -332,7 +337,18 @@
       "die": [
         "die"
       ],
-      "height": 5.4
+      "height": 5.4,
+      "muzzle": {
+        "eff_twinautocannon_01": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
+        "eff_twinautocannon_02": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
+        "eff_heavybolter": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
+        "eff_fragstormgrenadelauncher_01": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
+        "eff_fragstormgrenadelauncher_02": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
+        "eff_fragstormgrenadelauncher_03": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
+        "eff_ironhailheavystubber_R": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
+        "eff_ironhailheavystubber_L": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
+        "eff_incendium_01": ["defiler_battlecannon", -0.00569, 2.535, 2.585]
+      }
     },
     "fulgrim": {
       "source": "stl_fulgrim",
@@ -420,7 +436,13 @@
         "mel1",
         "mel2"
       ],
-      "fire": []
+      "fire": [],
+      "muzzle": {
+        "rider_eff_staff": ["zerklarmpalm", -1.424, 2.761, 2.596],
+        "rider_eff_R_hand": ["zerklarmpalm", -1.424, 2.761, 2.596],
+        "eff_R_gun": ["zerklarmpalm", -1.424, 2.761, 2.596],
+        "eff_L_gun": ["zerklarmpalm", -1.424, 2.761, 2.596]
+      }
     },
     "kakophonist": {
       "source": "kakophonist",
@@ -467,7 +489,19 @@
         "die_1"
       ],
       "height": 5.8,
-      "_note": "plain hull (vis_master), left claw, right sonic blaster with the autocannon's firing clip"
+      "_note": "plain hull (vis_master), left claw, right sonic blaster with the autocannon's firing clip",
+      "muzzle": {
+        "eff_fraglauncher_L1": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_fraglauncher_L": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_fraglauncher_L3": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_fraglauncher_L2": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_fraglauncher_R1": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_fraglauncher_R": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_fraglauncher_R3": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_fraglauncher_R2": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_R_heavyonslaughtgatlingcannon": ["weapon_sonic_blaster", 1.126, 1.888, 1.306],
+        "eff_heavyflamer": ["dreadnaught_melee_wrist_l", -1.283, 0.7351, 1.062]
+      }
     },
     "predator": {
       "source": "predator",
@@ -506,7 +540,19 @@
             "aim_vertical_right"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_L_heavy_onslaught_gatling_cannon": ["autocannon_barel_1", 0.2178, 2.198, 2.891],
+        "eff_R_heavy_onslaught_gatling_cannon": ["autocannon_barel_1", 0.2178, 2.198, 2.891],
+        "eff_L_tempest_bolter_reaper_01": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_02": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_03": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_L_tempest_bolter_reaper_04": ["hb_barrel_l_1", -2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_01": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_02": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_03": ["hb_barrel_r_1", 2.103, 1.196, 0.7864],
+        "eff_R_tempest_bolter_reaper_04": ["hb_barrel_r_1", 2.103, 1.196, 0.7864]
+      }
     },
     "vindicator": {
       "source": "vindicator",
@@ -536,7 +582,15 @@
           "yaw": "aim_horizontal_hull",
           "arc": 50
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_L_twin_las_talon": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_twin_las_talon": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_L_multi_melta_valiant_01": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_L_multi_melta_valiant_02": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_multi_melta_valiant_01": ["vindicator_gun", -0.4675, 1.491, 3.04],
+        "eff_R_multi_melta_valiant_02": ["vindicator_gun", -0.4675, 1.491, 3.04]
+      }
     },
     "land_raider": {
       "source": "land_raider",
@@ -581,7 +635,26 @@
           "yaw": "aim_horizontal_hull",
           "arc": 50
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_twinIcarusIronhailHeavyStubber_R": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_weapon_heavyOnslaughtGatlingCannon": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_4": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_5": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_L_frag_grenade_6": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_4": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_5": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_R_frag_grenade_6": ["hb_barrels_1", -0.294, 2.6, 2.404],
+        "eff_weapon_heavyLaserDestroyer": ["land_raider_lascannons_r", 2.89, 1.902, 0.7654],
+        "eff_weapon_twinHeavyBolter_R": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_twinHeavyBolter_L": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_L1": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_L2": ["hb_barrels_1", -0.4999, 2.6, 2.404],
+        "eff_weapon_stormbolters_R1": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_stormbolters_R2": ["hb_barrels_1", -0.08803, 2.6, 2.404],
+        "eff_weapon_macroplasmaincinerator": ["land_raider_lascannons_r", 2.89, 1.902, 0.7654]
+      }
     },
     "bld_hq": {
       "source": "bld_hq",
@@ -805,7 +878,15 @@
         "die_1"
       ],
       "height": 5.8,
-      "_note": "the Dreadnought with the blastmaster it bought; it has no firing clip of its own and takes the autocannon's"
+      "_note": "the Dreadnought with the blastmaster it bought; it has no firing clip of its own and takes the autocannon's",
+      "muzzle": {
+        "eff_macroplasmaincinerator": ["weapon_blastmaster", 1.135, 2.077, 1.858],
+        "eff_stormbolter_L1": ["weapon_blastmaster", 1.135, 2.077, 1.858],
+        "eff_stormbolter_L2": ["weapon_blastmaster", 1.135, 2.077, 1.858],
+        "eff_stormbolter_R1": ["weapon_blastmaster", 1.135, 2.077, 1.858],
+        "eff_stormbolter_R2": ["weapon_blastmaster", 1.135, 2.077, 1.858],
+        "eff_onslaughtgatlingcannon": ["dreadnaught_melee_wrist_l", -1.283, 0.7351, 1.062]
+      }
     },
     "lord_plasma": {
       "source": "lord_plasma",
