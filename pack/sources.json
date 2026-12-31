@@ -10,6 +10,7 @@
    ],
    "args": "--show chaos_cultist_unit_torso,space_marine_shoulder_pad_l,space_marine_shoulder_pad_r,cultist_sword,chaos_bolt_pistol --clips idle_1,idle_2,idle_3,run_1,melee_1,fire,die_1,die_2",
    "mapping": {
+    "leftHanded": true,
     "height": 2.3,
     "idle": [
      "idle_1",
@@ -145,6 +146,7 @@
     "weapon_bolt_pistol"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 2.8,
     "idle": [
      "idle_1",
@@ -185,6 +187,7 @@
     "slaanesh_powersword"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 3.2,
     "idle": [
      "idle_1",
@@ -304,6 +307,7 @@
    ],
    "args": "--hide helmet_2,siren_mask,chainsword,chainsword_blade,marine_sergeant_banner_rod,chaos_banner_rod,powerclaw_1,powerclaw_2,chaos_plasma_pistol,choas_aspiring_champion_banner,chaos_banner,front_cloth_2 --clips idle_1,idle_2,idle_3,move_run_1,melee_1,melee_2,idle_firing,die_1,die_2",
    "mapping": {
+    "leftHanded": true,
     "height": 3.2,
     "idle": [
      "idle_1",
@@ -335,6 +339,7 @@
    ],
    "args": "--hide chaos_banner,marine_sergeant_banner_rod,champion_head,champion_torso,horns,calfs02,chaos_raptor_chest_2,right_hand_claw,left_hand_claw,weapon_power_fist,chainsword_2,chainsword_2_blade,weapon_power_sword_02,weapon_power_mace_01,weapon_power_sword_01,chaos_power_weapon_01,weapon_power_axe_01,lightning_claw,lightning_claw_dual,weapon_plasma_pistol,weapon_melta_gun,weapon_flamer,chaos_plasma_rifle --clips idle_pistol_1,idle_pistol_2,idle_pistol_3,run_pistol,melee_1,melee_2,melee_3,idle_firing_pistol,die,die_2,die_3",
    "mapping": {
+    "leftHanded": true,
     "height": 3.0,
     "idle": [
      "idle_pistol_1",
@@ -368,6 +373,7 @@
    ],
    "args": "--hide chaos_banner,marine_sergeant_banner_rod,chaos_plasma_pistol,marine_power_sword,aspiring_champion_powerclaw --clips idle_1,idle_2,run_1,melee_1,melee_2,IDLE_FIRE",
    "mapping": {
+    "leftHanded": true,
     "height": 3.0,
     "idle": [
      "idle_1",
@@ -542,6 +548,7 @@
     "combat_drugs"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 3.3,
     "idle": [
      "idle_1",
@@ -572,6 +579,7 @@
    ],
    "args": "--show chaos_sorcerer_legs,chaos_sorcerer_shoulderpad_l,chaos_sorcerer_shoulderpad_r,chaos_sorcerer_bedlam_staff,chaos_bolt_pistol --clips idle_2,idle_3,run_1,librarian_force_weapon_melee_1,fire,die_1",
    "mapping": {
+    "leftHanded": true,
     "height": 3.5,
     "idle": [
      "idle_2",
@@ -1226,6 +1234,7 @@
     "slaanesh_powersword"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 4.71,
     "idle": [
      "idle_1",
@@ -1268,6 +1277,7 @@
     "slaanesh_powersword"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 3.2,
     "idle": [
      "idle_1",
@@ -1335,6 +1345,7 @@
     "combat_drugs"
    ],
    "mapping": {
+    "leftHanded": true,
     "height": 3.3,
     "idle": [
      "idle_1",
