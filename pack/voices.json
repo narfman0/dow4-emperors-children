@@ -19,7 +19,7 @@
    "noise_marines"
   ],
   "_asintjumppack": [
-   "raptor"
+   "noise_marines"
   ],
   "_bladeguard": [
    "daemons/daemonette"
@@ -62,7 +62,7 @@
    "lord_khorne"
   ],
   "_asint_jumppack": [
-   "raptor"
+   "noise_marines"
   ],
   "unit_emc_avatar": [
    "final_encore"

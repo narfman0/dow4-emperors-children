@@ -263,57 +263,31 @@
       "height": 3.2,
       "_note": "squad leader, power sword and bolt pistol; built box 2.64 (backpack horns)"
     },
-    "raptor": {
-      "source": "raptor",
+    "flawless_blade_jump": {
+      "source": "flawless_blade_jump",
       "leftHanded": true,
-      "idle": [
-        "idle_pistol_1",
-        "idle_pistol_2",
-        "idle_pistol_3"
-      ],
-      "moveSpeed": 9.7,
-      "move": [
-        "run_pistol"
-      ],
+      "height": 3.13,
+      "idle": ["idle_1", "idle_2", "idle_3"],
+      "moveSpeed": 10.1,
+      "move": ["run_1"],
       "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"],
-      "melee": [
-        "melee_1",
-        "melee_2",
-        "melee_3"
-      ],
-      "fire": [
-        "idle_firing_pistol"
-      ],
-      "die": [
-        "die",
-        "die_2",
-        "die_3"
-      ],
-      "height": 3.0,
-      "_note": "chainsword and bolt pistol; built box 2.47"
+      "melee": ["melee_1_sword", "melee_2_sword"],
+      "fire": ["idle_fire_01_pistol"],
+      "die": ["die_1", "die_2"],
+      "_note": "the same figure with the jump pack and the jump of the Raptors, in place of its own backpack (tools/pack_graft.py)"
     },
-    "raptor_champion": {
-      "source": "raptor_champion",
+    "noise_champion_jump": {
+      "source": "noise_champion_jump",
       "leftHanded": true,
-      "idle": [
-        "idle_1",
-        "idle_2"
-      ],
-      "moveSpeed": 9.7,
-      "move": [
-        "run_1"
-      ],
+      "height": 3.2,
+      "idle": ["idle_1", "idle_2", "idle_3"],
+      "moveSpeed": 9.6,
+      "move": ["move_run_1"],
       "jump": ["fly_launch", "fly_climb", "fly_descend", "fly_land"],
-      "melee": [
-        "melee_1",
-        "melee_2"
-      ],
-      "fire": [
-        "IDLE_FIRE"
-      ],
-      "die": [],
-      "height": 3.0,
-      "_note": "squad leader; idle/run/melee borrowed from the Space Marine sergeant; no ground death clip resolves; built box 2.47"
+      "melee": ["melee_1", "melee_2"],
+      "fire": ["idle_firing"],
+      "die": ["die_1", "die_2"],
+      "_note": "the same figure with the jump pack and the jump of the Raptors, in place of its own backpack (tools/pack_graft.py)"
     },
     "daemonette": {
       "source": "daemonette",
@@ -1070,12 +1044,12 @@
     "spm_infiltratsgt*": "noise_champion",
     "mod_spm_infiltratsgt*": "noise_champion",
     "emc_infiltratsgt*": "noise_champion",
-    "spm_asintjumppack*": "raptor",
-    "mod_spm_asintjumppack*": "raptor",
-    "emc_asintjumppack*": "raptor",
-    "spm_asintjumppacksgt*": "raptor_champion",
-    "mod_spm_asintjumppacksgt*": "raptor_champion",
-    "emc_asintjumppacksgt*": "raptor_champion",
+    "spm_asintjumppack*": "flawless_blade_jump",
+    "mod_spm_asintjumppack*": "flawless_blade_jump",
+    "emc_asintjumppack*": "flawless_blade_jump",
+    "spm_asintjumppacksgt*": "noise_champion_jump",
+    "mod_spm_asintjumppacksgt*": "noise_champion_jump",
+    "emc_asintjumppacksgt*": "noise_champion_jump",
     "spm_bladeguard*": "daemonette",
     "mod_spm_bladeguard*": "daemonette",
     "emc_bladeguard*": "daemonette",

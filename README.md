@@ -57,7 +57,7 @@ His claws, cloth and gold and the theatre's curtains, stage and gold follow the 
 | Emperor's Children Legionaries | `unit_spm_intercessor*` |
 | Tormentors | `unit_spm_infernus*` |
 | Flawless Blades | `unit_spm_asintercessor*` |
-| Raptors | `unit_spm_asintjumppack*` |
+| Flawless Blades (Jump Packs): the same squad after the upgrade | `unit_spm_asintjumppack*` |
 | Daemonettes | `unit_spm_bladeguard*` |
 | Noise Marines | `unit_spm_eliminator*` |
 | Blastmasters | `unit_spm_eradic*` |
@@ -99,7 +99,7 @@ unbearable noise. Each ability was seen working, and computer players use them. 
 | Emperor's Children Legionaries | Frag Grenades; **Rapture**: +30 % damage and more armour penetration for 8 s, but 15 % more damage taken |
 | Tormentors (new in 0.7.0) | Frag Grenades; **Rapture** |
 | Flawless Blades | **Perfect Stroke**: +25 % damage and far more armour penetration for 8 s |
-| Raptors | Jump Pack Assault |
+| Flawless Blades with jump packs | Jump Pack Assault, and **Perfect Stroke** stays |
 | Daemonettes | **Quicksilver** (always on): 20 % less melee damage taken |
 | Noise Marines | **Wall of Noise**: enemies within 45 m are 25 % slower and deal 20 % less damage for 8 s. They are no longer hidden from a distance |
 | Blastmasters | **Shattering Chord**: enemies within 45 m lose armour and take 15 % more damage for 8 s |
@@ -164,7 +164,7 @@ carries and Dawn of War: Soulstorm, and are not ours: see
 
 | Your game | Units |
 |---|---|
-| Warhammer 40,000: Space Marine 2 | 4: Cultists, Emperor's Children Legionaries, Raptors, Sonic Dreadnought |
+| Warhammer 40,000: Space Marine 2 | 3: Cultists, Emperor's Children Legionaries, Sonic Dreadnought |
 
 They stay on your machine and are never part of a download.
 
@@ -193,10 +193,9 @@ is by KING Art Games.
 | ![Herald of Slaanesh](docs/units/herald.jpg)<br>Herald of Slaanesh | ![Lord Kakophonist](docs/units/kakophonist.jpg)<br>Lord Kakophonist | ![Cultists](docs/units/cultist.jpg)<br>Cultists |
 | ![Emperor's Children Legionaries](docs/units/legionary.jpg)<br>Emperor's Children Legionaries | ![Tormentors](docs/units/flamer.jpg)<br>Tormentors | ![Flawless Blades](docs/units/flawless_blade.jpg)<br>Flawless Blades |
 | ![Chaos Terminators](docs/units/terminator.jpg)<br>Chaos Terminators | ![Noise Marines](docs/units/noise_marine.jpg)<br>Noise Marines | ![Blastmasters](docs/units/blastmaster.jpg)<br>Blastmasters |
-| ![Squad champion](docs/units/noise_champion.jpg)<br>Squad champion | ![Raptors](docs/units/raptor.jpg)<br>Raptors | ![Raptor champion](docs/units/raptor_champion.jpg)<br>Raptor champion |
-| ![Daemonettes](docs/units/daemonette.jpg)<br>Daemonettes | ![Fiends of Slaanesh](docs/units/fiend.jpg)<br>Fiends of Slaanesh | ![Seducer](docs/units/seducer.jpg)<br>Seducer |
-| ![Sonic Dreadnought](docs/units/dreadnought.jpg)<br>Sonic Dreadnought | ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator |
-| ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |  |  |
+| ![Squad champion](docs/units/noise_champion.jpg)<br>Squad champion | ![Flawless Blades (Jump Packs)](docs/units/flawless_blade_jump.jpg)<br>Flawless Blades (Jump Packs) | ![Daemonettes](docs/units/daemonette.jpg)<br>Daemonettes |
+| ![Fiends of Slaanesh](docs/units/fiend.jpg)<br>Fiends of Slaanesh | ![Seducer](docs/units/seducer.jpg)<br>Seducer | ![Sonic Dreadnought](docs/units/dreadnought.jpg)<br>Sonic Dreadnought |
+| ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |
 
 ### Building pictures
 
