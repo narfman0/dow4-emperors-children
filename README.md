@@ -32,6 +32,23 @@ do not get him.
 This is so since 0.6.0. In 0.5.0 he cost 700 requisition and 60 power, could be bought from the start, and computer players did not
 get him.
 
+### The Mirrored Theatre and The Final Encore
+
+New in 0.8.0; needs the shared plugin 0.8.0. The Final Encore is the Emperor's Children's avatar: a masked dancer with two claws, two swords and a fan of broken mirrors on his back,
+12 m high, the biggest thing on the field. No building sells him. You pay for him in squads:
+
+1. Own an **upgraded Daemon Pit** and build the **Mirrored Theatre**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
+2. Select infantry and right-click on the theatre. The squads go in and are gone for good; each fills it by its price, less for men already lost. It is full at 1500, and its mirrors light up one
+   after the other. Commanders, Fulgrim, vehicles and Fiends of Slaanesh stay outside.
+3. The bell tolls for 30 seconds, then he comes and the theatre is used up. If it is destroyed before that, everything you gave is lost.
+
+One theatre at a time, and none while he lives. He takes 40 population, and 150 requisition and 6 power a minute. His blows hit whole groups and hurt buildings even more; **Cutting Reflections** (always on)
+hurts enemies close to him and takes 2 of their armour, and **Deafening Finale** makes enemies within 40 m 30 % slower and 20 % weaker for 10 seconds. He is slow, cannot retreat or be revived, and where he
+falls the ground is spoiled for 30 seconds, for your troops too. His rules and numbers are those of the Death Guard's avatar. Computer players build the theatre and use him on Hard and Very Hard.
+
+Both models were generated with Tripo from our own description, then taken apart, rigged and animated by this project; the sounds are this project's own.
+His claws, cloth and gold and the theatre's curtains, stage and gold follow the army's colours in the Army Painter.
+
 ## Units
 
 | Emperor's Children | Space Marines unit it is a twin of |
@@ -94,6 +111,7 @@ sounds are stock. **New** ones are in bold.
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
 | Fulgrim | Daemonic Roar: everybody within 30 m deals 75 % more damage and takes 80 % less for 15 s; Daemonic Charge; **Phoenician's Perfection** (always on): Emperor's Children near him deal 10 % more damage and are 15 % faster |
+| The Final Encore (new in 0.8.0) | **Cutting Reflections** (always on); **Deafening Finale**: enemies within 40 m are 30 % slower and deal 20 % less damage for 10 s |
 | Lord Exultant | Call to Slaughter; equipment: **Perfect Duel** (one mighty blow that throws back whoever stands around), Maddening Allure, Fire Overwatch |
 | Sorcerer of Slaanesh | Doombolt; equipment: Warp Lightning, Chains of Torment, Warp Shield, Warptime |
 | Herald of Slaanesh | Dance of Excess (always on); equipment: Headlong Dance, Quickening Rhythm, Dazzling Steps |
@@ -121,6 +139,7 @@ The Sonic Dreadnought has a sonic blaster and, bought, a blastmaster. The Noise 
 | Power Node | `bdg_spm_powernode*` |
 | Heavy Bolter Turret | `bdg_spm_turretsmall*` |
 | Hellfire Tower | `bdg_spm_turretlarge*` |
+| Mirrored Theatre (new in 0.8.0) | extra building, on the rules of `bdg_spm_production3_s1` |
 
 ## Install
 
@@ -136,7 +155,7 @@ there: of a faction that is there twice the newer one is used. Of zips up to 0.7
 
 **Uninstall:** delete `BepInEx/plugins/DoW4EmperorsChildren/`, and `BepInEx/plugins/DoW4Factions/packs/emc/` if it is there.
 
-The download brings the faction's models, unit pictures and voices. They are converted from Ultimate Apocalypse, the mods it
+The download brings the faction's models, unit pictures and voices. The Final Encore and the Mirrored Theatre were generated with Tripo from our own description. All others are converted from Ultimate Apocalypse, the mods it
 carries and Dawn of War: Soulstorm, and are not ours: see
 [dow4-factions, Credits](https://github.com/narfman0/dow4-factions/blob/main/CREDITS.md).
 

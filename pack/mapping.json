@@ -1,6 +1,48 @@
 {
   "cards": {"infernus": "flamer"},
   "models": {
+    "avatar": {
+      "source": "avatar",
+      "idle": [
+        "idle_1",
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "cast": {
+        "abi_emc_deafening_finale": "cast_1"
+      },
+      "quiet": true,
+      "height": 12,
+      "moveSpeed": 4.8,
+      "_note": "own model: dow4-factions art/leaders/final_encore, packed by tools/avatar_art.py"
+    },
+    "belfry": {
+      "source": "belfry",
+      "idle": [
+        "idle_1"
+      ],
+      "stages": {
+        "build": "build_1",
+        "fill": "fill_1",
+        "full": "idle_toll",
+        "fall": "die_1"
+      },
+      "height": 13,
+      "front": "camera-round",
+      "_cardClip": "idle_toll",
+      "_note": "own model: dow4-factions art/leaders/mirrored_theatre, packed by tools/avatar_art.py"
+    },
     "cultist": {
       "source": "cultist",
       "leftHanded": true,
@@ -979,6 +1021,8 @@
     }
   },
   "units": {
+    "emc_avatar": "avatar",
+    "bdg_emc_theatre*": "belfry",
     "spm_infiltrat*": "cultist",
     "mod_spm_infiltrat*": "cultist",
     "emc_infiltrat*": "cultist",

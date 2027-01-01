@@ -158,7 +158,9 @@
   "abi_emc_smoke_launchers": "abi_screen",
   "abi_emc_phoenicians_perfection": "dance",
   "abi_emc_quicksilver": "abi_screen",
-  "abi_emc_stupefying_musk": "abi_weaken"
+  "abi_emc_stupefying_musk": "abi_weaken",
+  "abi_emc_deafening_finale": "abi_weaken",
+  "abi_emc_cutting_reflections": "abi_corrode"
  },
  "keep": {},
  "palette": {

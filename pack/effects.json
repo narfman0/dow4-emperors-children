@@ -27,6 +27,13 @@
     { "for": ["dreadnought*", "seducer"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.18 speed=1.4 life=1.5 rate=0.4 trail", "at": [[0.2, 0.9, -0.6]] },
     { "for": ["land_raider", "predator", "vindicator"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.3, 0.7, -1.1]] },
     { "for": ["dreadnought*", "seducer"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.2, 0.75, -0.3]] },
-    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
-  ]
+    { "for": ["bdg_emc_hq*", "bdg_emc_production*", "bdg_emc_researchcenter*", "bdg_emc_redeployment*", "bdg_emc_listeningpost*", "bdg_emc_power*", "bdg_emc_turret*", "bdg_emc_droppod*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] },
+    { "note": "Mirrored Theatre: on its wall; at the places of the other buildings the fire hung in the air over the open stage", "for": ["bdg_emc_theatre*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[4.9, 0.6, -2.7], [-2.2, 0.7, -4.6]] }
+  ],
+  "aura": [
+   {"note": "The Final Encore: scented vapour, pink, low round his hooves and behind him when he walks", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#ff5cc0 greys=1 light=2.8", "form": "size=3.4 speed=1 life=1.8 rate=0.4 alpha=1.5 trail", "at": [[2.6, 0.02, 1.8], [-2.6, 0.02, 1.8], [0, 0.02, -2.8]]},
+   {"note": "Mirrored Theatre: the same vapour over the edge of the stage once half the mirrors are lit", "for": ["bdg_emc_theatre*"], "filled": 0.5, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#ff5cc0 greys=1 light=2.8", "form": "size=2.4 speed=0.8 life=1.6 rate=0.4 alpha=1.5", "at": [[3.6, 0.12, 4.0], [-3.6, 0.12, 4.0]]},
+   {"note": "and out of the middle when it is full", "for": ["bdg_emc_theatre*"], "filled": 1, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#c070ff greys=1 light=2.8", "form": "size=3.0 speed=1 life=1.8 rate=0.5 alpha=1.6", "at": [[0, 0.12, 1.3]]}
+  ],
+  "fall": {"note": "the ground he spoils where he falls; the game's steam is pale grey", "colour": "#e050b0 greys=1 light=1.8", "form": "size=2.4 rate=0.5 alpha=0.9"}
 }
