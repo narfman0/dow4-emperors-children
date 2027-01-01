@@ -56,7 +56,7 @@
   "unit_spm_asintercessor": {"hp": 1.0, "speed": 1.2, "damage": 1.25, "cost": 1.2},
   "unit_spm_outrider": {"hp": 1.1, "speed": 0.95, "damage": 1.2, "cost": 1.1, "boards": false},
   "unit_spm_eradic": {"damage": 1.1, "cost": 1.1},
-  "unit_spm_eliminator": {"stealth": false},
+  "unit_spm_eliminator": {"stealth": false, "icon": {"Sniper": "HeavyRanged"}},
   "unit_spm_phoboscptuniq": {"stealth": false}
  }
 }
