@@ -35,5 +35,9 @@
    {"note": "Mirrored Theatre: the same vapour over the edge of the stage once half the mirrors are lit", "for": ["bdg_emc_theatre*"], "filled": 0.5, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#ff5cc0 greys=1 light=2.8", "form": "size=2.4 speed=0.8 life=1.6 rate=0.4 alpha=1.5", "at": [[3.6, 0.12, 4.0], [-3.6, 0.12, 4.0]]},
    {"note": "and out of the middle when it is full", "for": ["bdg_emc_theatre*"], "filled": 1, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#c070ff greys=1 light=2.8", "form": "size=3.0 speed=1 life=1.8 rate=0.5 alpha=1.6", "at": [[0, 0.12, 1.3]]}
   ],
-  "fall": {"note": "the ground he spoils where he falls; the game's steam is pale grey", "colour": "#e050b0 greys=1 light=1.8", "form": "size=2.4 rate=0.5 alpha=0.9"}
+  "marks": [
+   { "note": "Deafening Finale: the sign on him and on those he weakens, red in the game", "for": ["abi_emc_deafening_finale"], "status": "Debuff", "by": "avatar", "colour": "#ff5cc0 light=0.35" },
+   { "note": "Cutting Reflections: the sign on those near him, red arrows in the game", "for": ["abi_emc_cutting_reflections"], "status": "IngrainedSuperiority", "radius": 30, "seconds": 7, "colour": "#ff5cc0" }
+  ],
+  "fall": { "note": "the ground he spoils where he falls: the vapour he had about him", "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "rings": [1, 5, 9], "colour": "#ff5cc0 greys=1 light=2.6", "form": "size=9 speed=2 life=3 rate=0.036 alpha=2.9 gather" }
 }
