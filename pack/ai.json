@@ -5,9 +5,9 @@
     {"blades": 1, "legion": 0.9, "tormentors": 0.5},
     {"blades": 1, "legion": 0.5, "tormentors": 0.4, "daemonettes": 0.5, "blast": 0.3},
     {"blades": 0.4, "legion": 0.2, "tormentors": 0.2, "noise": 1, "daemonettes": 1, "blast": 0.7, "fiends": 0.5, "terminators": 0.3, "seducer": 0.5},
-    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15},
-    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15},
-    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15}
+    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"cultists": 0.15, "blades": 0.15, "legion": 0.15, "tormentors": 0.15, "noise": 0.15, "blast": 0.15, "daemonettes": 0.15, "fiends": 0.15, "terminators": 0.15, "seducer": 0.15, "sonic": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4}
   ],
   "lateFrom": 4,
   "late": {
@@ -52,7 +52,8 @@
     "seducer": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
     "sonic": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
-    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}},
+    "rhino": {"tier": 1, "units": {"unit_emc_rhino": 1, "unit_spm_asintercessor_chainswd_default": [2, 2]}}
   },
   "wargear": {
     "noise": ["upg_spm_eradic_heavymeltarifle", "upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame", "upg_spm_eliminator_lasfusil", "upg_spm_eliminatorsgt_instigatorcarbine"],
