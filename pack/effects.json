@@ -1,16 +1,16 @@
 {
   // What the pack's units show in place of the Space Marines' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "sonic weapons: a pink wave", "gun": ["weapon_beam_melta", "weapon_beam_heavymelta", "weapon_bolter_sniper", "weapon_rifle_lasfusil", "weapon_plasma_macroplasmaincinerator*"], "like": "weapon_beam_shokkrifle", "hitSize": 0.5, "beam": [0.4, 0.6], "colour": "#ff50b8" }
+    { "note": "sonic weapons: a pink wave", "gun": ["weapon_beam_melta", "weapon_beam_heavymelta", "weapon_bolter_sniper", "weapon_rifle_lasfusil", "weapon_plasma_macroplasmaincinerator*"], "like": "weapon_beam_shokkrifle", "hitSize": 0.5, "beam": [0.4, 0.6], "colour": "#ff50b8", "light": 0 }
   ],
   "flying": [
-    { "note": "Blastmaster of the Dreadnought", "what": ["prjctl_spm_dreadnoughtrdm_macroplasmainci*"], "colour": "#ff50b8" },
-    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#ff50b8" }
+    { "note": "Blastmaster of the Dreadnought", "what": ["prjctl_spm_dreadnoughtrdm_macroplasmainci*"], "colour": "#ff50b8", "form": "light=0" },
+    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#ff50b8", "form": "light=0" }
   ],
   "blasts": [
-    { "note": "the big gun of the heavy tank: its burst half as large", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "form": "size=0.5 speed=0.5 light=0.5" },
-    { "what": ["*aoe_prjctl_spm_dreadnoughtrdm_macroplasmainci*"], "colour": "#ff50b8", "form": "size=0.7 speed=0.7" },
-    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#ff50b8" }
+    { "note": "the big gun of the heavy tank: its burst half as large", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "form": "size=0.5 speed=0.5 light=0" },
+    { "what": ["*aoe_prjctl_spm_dreadnoughtrdm_macroplasmainci*"], "colour": "#ff50b8", "form": "size=0.7 speed=0.7 light=0" },
+    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#ff50b8", "form": "light=0" }
   ],
   "bursts": [
     { "note": "the Terminator Captain's burst, half as large", "effect": "e6abc3bb349836e4c8fd63bd4c79e438", "size": 0.5 },
