@@ -350,7 +350,7 @@
         "idle_1",
         "idle_2"
       ],
-      "moveSpeed": 3,
+      "moveSpeed": 4.5,
       "move": [
         "run_1"
       ],
@@ -365,7 +365,7 @@
       "die": [
         "die"
       ],
-      "height": 5.4,
+      "height": 8.1, "ring": 1.35,
       "muzzle": {
         "eff_twinautocannon_01": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
         "eff_twinautocannon_02": ["defiler_battlecannon", -0.00569, 2.535, 2.585],
@@ -547,7 +547,7 @@
         "die_1",
         "death_2"
       ],
-      "height": 4.0,
+      "height": 5.2,
       "melee": [],
       "_note": "autocannon turret, heavy bolter sponsons, hatch closed, no decorations; tank: no move clip; built box 2.89",
       "aim": [
@@ -598,7 +598,7 @@
         "death_1",
         "death_2"
       ],
-      "height": 3.3,
+      "height": 4.3,
       "melee": [],
       "_note": "bare hull, hatch closed; tank: no move clip; built box 2.39, same hull scale as the predator",
       "aim": [
@@ -628,7 +628,7 @@
       "idle": ["idle_1"],
       "fire": ["gunner_fire"],
       "die": ["death_1", "death_2"],
-      "height": 4.0,
+      "height": 5.2,
       "move": [],
       "melee": [],
       "aim": [{"yaw": "aim_horizontal_main", "pitch": ["aim_vertical_main"]}],
@@ -660,7 +660,7 @@
         "death_1",
         "death_2"
       ],
-      "height": 4.65,
+      "height": 6.2,
       "melee": [],
       "_note": "bare hull, lascannon sponsons, hatch closed; tank: no move clip; built box 3.38, same hull scale as the predator",
       "aim": [
