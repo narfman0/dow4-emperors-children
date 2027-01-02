@@ -1,0 +1,800 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Emperor's Children": "帝皇之子",
+  "Fulgrim": "福格瑞姆",
+  "The Phoenician, Daemon Primarch of Slaanesh.": "紫庭鳳凰，色孽的惡魔原體。",
+  "Lord Exultant": "狂喜領主",
+  "Seeks the perfect duel.": "追求完美的決鬥。",
+  "Sorcerer of Slaanesh": "色孽巫師",
+  "Whispers and warpfire.": "低語與亞空間火焰。",
+  "Herald of Slaanesh": "色孽使者",
+  "Leads the dance.": "引領死亡之舞。",
+  "Lord Kakophonist": "噪樂領主",
+  "Conducts the wall of sound.": "指揮噪音之牆。",
+  "Excess": "放縱",
+  "Every sensation feeds it: each kill, and each place taken most of all.": "一切感官刺激都能增加放縱：每次擊殺皆然，而攻佔據點尤甚。",
+  "Chaos Rhino": "混沌犀牛運兵車",
+  "Transport": "運輸載具",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>可搭載兩個小隊</indent>\n• <indent=3%>機動性高</indent>\n• <indent=3%>輕度武裝</indent>",
+  "Combi-Bolter": "複合爆彈槍",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>對裝甲單位效果不佳</indent>",
+  "Flamer Infantry": "噴火步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚燒整個小隊</indent>\n• <indent=3%>對步兵效果佳</indent>",
+  "The Final Encore": "終焉安可",
+  "Avatar": "化身",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>可攻擊整群敵人</indent>\n• <indent=3%>可摧毀建築</indent>\n• <indent=3%>行動緩慢，無法撤退</indent>",
+  "Mirrored Theatre": "鏡面劇場",
+  "Sacrifice": "獻祭",
+  "Right-click sends infantry in, for good. When full, The Final Encore comes after 30 s. If it falls before that, all is lost.": "按右鍵可派步兵進入，進入後無法返回。滿員時，終焉安可將於 30 秒後降臨。若在此之前遭到摧毀，一切將化為烏有。",
+  "Deafening Finale": "震耳終曲",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "40 公尺內的敵人速度減慢 30%，造成的傷害降低 20%，持續 10 秒。",
+  "Cutting Reflections": "鋒利倒影",
+  "Enemies close to him lose armour and take damage.": "靠近他的敵人會失去護甲並受到傷害。",
+  "Frag Grenades": "爆裂手榴彈",
+  "Mark for Death": "死亡標記",
+  "Redeployment Time": "重新部署時間",
+  "Rapture": "狂喜",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "一段時間內提升造成的傷害與穿甲，但受到的傷害也會增加。",
+  "Perfect Stroke": "完美一擊",
+  "Deals more damage and pierces armour far better for a duration.": "一段時間內提升造成的傷害，並大幅提升穿甲。",
+  "Quicksilver": "疾如水銀",
+  "Takes less melee damage.": "降低受到的近戰傷害。",
+  "Wall of Noise": "噪音之牆",
+  "Enemies in range move slower and deal less damage for a duration.": "一段時間內，範圍內的敵人移動速度減慢，造成的傷害降低。",
+  "Shattering Chord": "粉碎和弦",
+  "Enemies in range lose Armour and take more damage for a duration.": "一段時間內，範圍內的敵人會失去護甲，且受到的傷害提升。",
+  "Warp Step": "亞空間躍步",
+  "Vanish and appear at target location in range.": "消失並出現在範圍內的目標位置。",
+  "Stupefying Musk": "迷醉麝香",
+  "Enemies nearby move slower and deal less damage. Several units with it count once.": "附近敵人的移動速度減慢，造成的傷害降低。多個單位擁有此效果時僅計算一次。",
+  "Fire Frenzy": "狂熱射擊",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "一段時間內大幅提升攻擊速度，但受到的傷害也會增加。",
+  "Fatal Embrace": "致命擁抱",
+  "Kill a member of target enemy unit and restore HP. Deals damage to Commanders and machines instead.": "擊殺目標敵方單位的一個成員，並補充生命值。對指揮官與機械則改為造成傷害。",
+  "Smoke Launchers": "煙霧發射器",
+  "Takes less damage for a duration.": "一段時間內降低受到的傷害。",
+  "Phoenician's Perfection": "紫庭鳳凰的完美",
+  "Emperor's Children nearby deal more damage and move faster.": "提升附近帝皇之子造成的傷害與移動速度。",
+  "Perfect Duel": "完美決鬥",
+  "Strike target enemy with one mighty blow. Throws back enemies nearby.": "對目標敵人施以強力一擊，並擊退附近敵人。",
+  "Headlong Dance": "忘我之舞",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。會先與單位分離。",
+  "Quickening Rhythm": "漸快節奏",
+  "Increases damage dealt by units in range for a duration.": "一段時間內提升範圍內單位造成的傷害。",
+  "Rising Cacophony": "高漲噪樂",
+  "Increases attack speed for units in range for a duration.": "一段時間內提升範圍內單位的攻擊速度。",
+  "Bound Daemon": "受縛惡魔",
+  "Praise the Dark Prince": "讚美黑暗王子",
+  "Increases damage dealt by the Commander.": "提升指揮官造成的傷害。",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>爆音砲：超載</b></indent>",
+  "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>朝目標敵人發射一道穿透音符</indent>\n• <indent=3%>無視掩體</indent>",
+  "Sonic Infantry": "音波步兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>長射程效果佳</indent>\n• <indent=3%>減速並削弱敵人</indent>\n• <indent=3%>移動時無法發射</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>近戰效果極佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>疾如水銀：難以擊中</indent>",
+  "Daemon Beasts": "惡魔野獸",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>機動性極高</indent>\n• <indent=3%>麝香可削弱附近敵人</indent>",
+  "Anti-Infantry Daemon Engine": "對步兵惡魔引擎",
+  "All-Purpose Daemon Engine": "多功能惡魔引擎",
+  "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>以聲音殺敵</indent>\n• <indent=3%>遠程效果佳</indent>\n• <indent=3%>驅策大軍前進</indent>",
+  "Frag Launcher": "爆裂榴彈發射器",
+  "Terminator Muster": "終結者集結",
+  "Blastmaster: Overcharge": "爆音砲：超載",
+  "Grand Crescendo": "宏偉漸強",
+  "Blade Champion: Overcharged Plasma": "刀刃冠軍：超載電漿",
+  "Kakophonist's Choir": "噪樂師合唱團",
+  "Champion: Overcharged Plasma": "冠軍：超載電漿",
+  "Plasma Destroyer Overcharge": "電漿毀滅砲超載",
+  "Havoc Launcher": "浩劫飛彈發射器",
+  "Coven: Warp Wards": "巫會：亞空間結界",
+  "Retinue: Hardened": "親衛隊：強化",
+  "Lord's Retinue": "領主親衛隊",
+  "Killing Note": "致命音符",
+  "Resonance Mine": "共振地雷",
+  "Heavy Plasma Pistol": "重型電漿手槍",
+  "Blade Champion: Chainsword and Plasma Pistol": "刀刃冠軍：鏈鋸劍與電漿手槍",
+  "Noise Champion: Sonic Bolt Pistol": "噪音冠軍：音波爆彈手槍",
+  "Killing Note: Sustained": "致命音符：延音",
+  "Plasma Pistol: Overcharge": "電漿手槍：超載",
+  "Force Staff": "力場杖",
+  "Coven: Warp Fury": "巫會：亞空間之怒",
+  "Last Dance": "最後之舞",
+  "Aura of Dread": "恐怖氣場",
+  "Dancing Troupe": "舞者劇團",
+  "Marksman Bolters": "神射手爆彈槍",
+  "Doom Siren": "末日警笛",
+  "Sorcerer's Coven": "巫師巫會",
+  "Combat Elixirs": "戰鬥靈藥",
+  "Doombolt: Warp Lightning": "末日魔彈：亞空間閃電",
+  "Dancer's Glaive": "舞者長刃",
+  "Plasma Pistol": "電漿手槍",
+  "Warp-Forged Plate": "亞空間鍛造護甲",
+  "Sonic Bolt Pistol": "音波爆彈手槍",
+  "Dazzling Steps": "炫目舞步",
+  "Mark of Chaos": "混沌印記",
+  "Blade Champion: Power Maul and Plasma Pistol": "刀刃冠軍：動力槌與電漿手槍",
+  "Blade Champion: Power Sword and Plasma Pistol": "刀刃冠軍：動力劍與電漿手槍",
+  "Call to Slaughter": "屠殺號召",
+  "Daemon Blade": "惡魔之刃",
+  "Warpflame": "亞空間烈焰",
+  "Maddening Allure": "癲狂魅惑",
+  "Blade Champion: Power Sword and Hand Flamer": "刀刃冠軍：動力劍與掌中噴火器",
+  "Rapid-Fire Bolters": "速射爆彈槍",
+  "Sonic Blaster": "音波爆槍",
+  "Blastmaster": "爆音砲",
+  "Twin Lascannon": "雙聯雷射砲",
+  "Doombolt": "末日魔彈",
+  "Opening Step": "開場舞步",
+  "Duelling Blade": "決鬥之刃",
+  "Blade Mastery": "刀劍精通",
+  "Perfect Parry": "完美格擋",
+  "Flawless Strikes": "無瑕打擊",
+  "Pain Is Pleasure": "痛苦即歡愉",
+  "Flashing Blades": "閃耀刀刃",
+  "Champion: Power Maul and Plasma Pistol": "冠軍：動力槌與電漿手槍",
+  "Blade Champion: Power Maul and Bolt Pistol": "刀刃冠軍：動力槌與爆彈手槍",
+  "Blade Champion: Power Sword and Bolt Pistol": "刀刃冠軍：動力劍與爆彈手槍",
+  "Reaper Autocannon": "收割者自動砲",
+  "Missile Launcher": "飛彈發射器",
+  "Warp-Hardened Armour": "亞空間硬化護甲",
+  "Jump Pack Assault": "跳躍背包突擊",
+  "Champion: Power Sword and Hand Flamer": "冠軍：動力劍與掌中噴火器",
+  "Flamers": "噴火器",
+  "Piercing Sonic Cannons": "穿透音波砲",
+  "Plasma Destroyer": "電漿毀滅砲",
+  "Hellfire Flamers": "地獄火噴火器",
+  "Final Flourish": "最終華彩",
+  "Reinforced Turrets I": "強化砲塔 I",
+  "Reinforced Turrets II": "強化砲塔 II",
+  "Listening Post Plating I": "監聽站裝甲 I",
+  "Listening Post Plating II": "監聽站裝甲 II",
+  "Listening Post Plating III": "監聽站裝甲 III",
+  "Blooded Engines": "染血引擎",
+  "Chains of Torment": "折磨鎖鏈",
+  "Noise Marines Reinforcements": "噪音戰士援軍",
+  "Terminators from the Warp": "亞空間終結者",
+  "Grenade Launchers": "榴彈發射器",
+  "Jump Packs": "跳躍背包",
+  "Amplified Blastmasters": "增幅爆音砲",
+  "Fortify Listening Post": "加固監聽站",
+  "Fortify Listening Post II": "加固監聽站 II",
+  "Doombolt: Daze": "末日魔彈：暈眩",
+  "Hardened Structures": "強化建築",
+  "Unholy Vigour I": "邪惡活力 I",
+  "Unholy Vigour II": "邪惡活力 II",
+  "Unholy Vigour III": "邪惡活力 III",
+  "Sharpened Claws": "銳化之爪",
+  "Curse of Chaos": "混沌詛咒",
+  "Shroud of Shadow": "暗影帷幕",
+  "Daemonforged Weapons I": "惡魔鍛造武器 I",
+  "Daemonforged Weapons II": "惡魔鍛造武器 II",
+  "Daemonforged Weapons III": "惡魔鍛造武器 III",
+  "Long War Veterans": "萬年長戰老兵",
+  "Temple Muster": "神殿集結",
+  "Scavenged Armour": "拾荒護甲",
+  "Dance of Excess": "放縱之舞",
+  "Warp Storm": "亞空間風暴",
+  "Warp Rift": "亞空間裂隙",
+  "Perfect Pitch": "完美音準",
+  "Fiends of Slaanesh Reinforcements": "色孽邪獸援軍",
+  "Heavy Flamer": "重型噴火器",
+  "Expand Chaos Temple": "擴建混沌神殿",
+  "Expand Machine Pit": "擴建機械坑",
+  "Expand Daemon Pit": "擴建惡魔坑",
+  "Warp Gate Capacity": "亞空間之門容量",
+  "Dreadclaw": "恐爪空投艙",
+  "Heldrake Strike": "地獄飛龍空襲",
+  "Warp Sight": "亞空間視界",
+  "Blastmasters": "爆音砲",
+  "Chaos Vindicator": "混沌辯護者戰車",
+  "Warp Shield": "亞空間護盾",
+  "Wailing Sonic Cannons": "哀嚎音波砲",
+  "Dreadclaw Plating": "恐爪空投艙裝甲",
+  "Shrouding Rites": "遮蔽儀式",
+  "Blooded Warband": "染血戰幫",
+  "Dreadnought Hide": "無畏機兵外殼",
+  "Chaos Predator": "混沌掠食者戰車",
+  "Warptime": "亞空間時流",
+  "Demolisher Cannon": "破壞者加農砲",
+  "Dreadclaw Weapons": "恐爪空投艙武器",
+  "Tank Armour I": "戰車裝甲 I",
+  "Tank Armour II": "戰車裝甲 II",
+  "Dark Favour": "黑暗眷顧",
+  "Autocannon Turret": "自動砲砲塔",
+  "Relentless Advance": "無情推進",
+  "Daemonic Wards": "惡魔結界",
+  "Dreadnought Frame I": "無畏機兵骨架 I",
+  "Dreadnought Frame II": "無畏機兵骨架 II",
+  "Numbed Nerves": "麻木神經",
+  "Sonic Dreadnought": "音波無畏機兵",
+  "Reserve Capacity": "後備軍容量",
+  "Flawless Blades": "無瑕之刃",
+  "Flawless Blades (Jump Packs)": "無瑕之刃 (跳躍背包)",
+  "Sacrificial Circle": "獻祭法陣",
+  "Plasma Generator": "電漿發電機",
+  "Daemonic Roar": "惡魔咆哮",
+  "Dark Chirurgery": "黑暗手術",
+  "Swift Conquest I": "迅捷征服 I",
+  "Swift Conquest II": "迅捷征服 II",
+  "Plasma Siphon I": "電漿虹吸器 I",
+  "Plasma Siphon II": "電漿虹吸器 II",
+  "Plasma Siphon III": "電漿虹吸器 III",
+  "Swift Reserves": "迅捷後備軍",
+  "Chaos Land Raider": "混沌蘭德掠襲者",
+  "Listening Post": "監聽站",
+  "Emperor's Children Legionaries": "帝皇之子軍團戰士",
+  "Warp Gate": "亞空間之門",
+  "Daemonettes": "色孽魔女",
+  "Noise Marines": "噪音戰士",
+  "Chaos Terminators": "混沌終結者",
+  "Chaos Temple": "混沌神殿",
+  "Machine Pit": "機械坑",
+  "Daemon Pit": "惡魔坑",
+  "Heavy Bolter Turret": "重型爆彈槍砲塔",
+  "Hellfire Tower": "地獄火塔樓",
+  "Daemonic Charge": "惡魔衝鋒",
+  "Burning Desire": "熾熱慾望",
+  "Cultists": "邪教徒",
+  "Tormentors": "折磨者",
+  "Fiends of Slaanesh": "色孽邪獸",
+  "Seducer": "魅惑者",
+  "Power Node": "電力節點",
+  "Aspiring Champions": "野心冠軍",
+  "Desecrated Stronghold": "褻瀆要塞",
+  "Alpha Legion": "阿爾法軍團",
+  "Black Legion": "黑色軍團",
+  "Death Guard": "死亡守衛",
+  "Iron Warriors": "鋼鐵戰士",
+  "Night Lords": "午夜領主",
+  "Thousand Sons": "千子",
+  "Word Bearers": "懷言者",
+  "World Eaters": "吞世者",
+  "Belfry": "鐘樓",
+  "Cultist": "邪教徒",
+  "Legionary": "軍團戰士",
+  "Flamer": "噴火器",
+  "Flawless Blade": "無瑕之刃",
+  "Terminator": "終結者",
+  "Noise Marine": "噪音戰士",
+  "Noise Marine Blastmaster": "噪音戰士爆音砲",
+  "Noise Champion": "噪音冠軍",
+  "Flawless Blade Jump": "無瑕之刃跳躍背包",
+  "Noise Champion Jump": "噪音冠軍跳躍背包",
+  "Daemonette": "色孽魔女",
+  "Fiend": "邪獸",
+  "Lord": "領主",
+  "Sorcerer": "巫師",
+  "Herald": "使者",
+  "Kakophonist": "噪樂師",
+  "Dreadnought": "無畏機兵",
+  "Predator": "掠食者戰車",
+  "Vindicator": "辯護者戰車",
+  "Rhino": "犀牛運兵車",
+  "Land Raider": "蘭德掠襲者",
+  "Headquarters": "總部",
+  "Temple": "神殿",
+  "Circle": "法陣",
+  "Warpgate": "亞空間之門",
+  "Listening Post 2": "監聽站 2",
+  "Listening Post 3": "監聽站 3",
+  "Generator": "發電機",
+  "Turret": "砲塔",
+  "Turret Missile": "飛彈砲塔",
+  "Tower": "塔樓",
+  "Terminator Autocannon": "終結者自動砲",
+  "Terminator Flamer": "終結者噴火器",
+  "Dreadnought Blastmaster": "無畏機兵爆音砲",
+  "Lord Plasma": "領主電漿手槍",
+  "Kakophonist Plasma": "噪樂師電漿手槍"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>裝備複合爆彈槍</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "恐爪空投艙"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "褻瀆要塞"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備重型爆彈槍</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備收割者自動砲</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "混沌神殿"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "混沌神殿"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "機械坑"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "機械坑"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "惡魔坑"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "惡魔坑"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "亞空間之門"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "獻祭法陣"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "地獄火塔樓"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "地獄火塔樓"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "重型爆彈槍砲塔"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "重型爆彈槍砲塔"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "需要升級建築：惡魔坑"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "建造混沌神殿"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "建造機械坑"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "建造惡魔坑"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "建造以生產戰幫精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "建造亞空間之門"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "建造獻祭法陣"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "可進行研究：混沌神殿"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "可進行研究：混沌神殿"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "可進行研究：機械坑"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "可進行研究：機械坑"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "可進行研究：惡魔坑"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "可進行研究：惡魔坑"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "可進行研究：獻祭法陣"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "可升級：混沌神殿"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "可升級：機械坑"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "可升級：惡魔坑"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "提升惡魔坑單位造成的傷害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "24f1fb82",
+   "提升色孽邪獸造成的近戰傷害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "f9f44a25",
+   "大幅縮短混沌終結者的生產時間與後備軍生產時間。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "提升惡魔坑單位的經驗值獲得量。"
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "戰幫英雄"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "縮短混沌神殿單位的生產時間。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "提升亞空間之門的最大儲備量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "縮短後備軍與亞空間之門單位的部署時間。\n\n移除褻瀆要塞範圍外建築的額外部署時間。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "06666ea4",
+   "提升下列單位的護甲：\n• <indent=3%>邪教徒</indent>\n• <indent=3%>帝皇之子軍團戰士</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "60503dc2",
+   "提升下列單位的無敵豁免效果：\n• <indent=3%>音波無畏機兵</indent>\n• <indent=3%>混沌掠食者戰車與混沌辯護者戰車</indent>\n• <indent=3%>混沌蘭德掠襲者</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "91a407a9",
+   "提升下列單位的最大生命值：\n• <indent=3%>邪教徒</indent>\n• <indent=3%>噪音戰士</indent>\n• <indent=3%>魅惑者</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "增加監聽站與載具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "87ea1867",
+   "混沌神殿與惡魔坑生產的所有單位初始即為老兵等級 1。\n\n不適用於：\n• <indent=3%>音波無畏機兵</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "機械坑生產的所有單位初始即為老兵等級 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "4b2ad152",
+   "提升下列單位的最大生命值：\n• <indent=3%>魅惑者</indent>\n• <indent=3%>音波無畏機兵</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "冠軍：超載電漿"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "冠軍：超載電漿"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "末日魔彈"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "電漿毀滅砲超載"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "b2feddbe",
+   "提升放縱獲得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "邪教徒通訊陣列"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "冠軍：超載電漿"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "2d638471",
+   "提升所有帝皇之子單位造成的傷害，並降低其受到的傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "56388bcb",
+   "提升放縱獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "電漿手槍：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "電漿手槍：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "5728ed5e",
+   "致命音符"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "電漿毀滅砲超載"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "地獄飛龍對目標位置進行轟炸，對範圍內的一切事物造成傷害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "8819b9e4",
+   "將混沌終結者部署至目標位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "b73d46ed",
+   "單位可透過戰鬥獲得經驗值。達到特定經驗值門檻時會提升老兵等級。\n\n每提升一個老兵等級，單位的最大生命值都會增加。\n\n帝皇之子單位每提升一個老兵等級，造成的傷害也會提升。"
+  ],
+  "tooltip_vet_spm_title": [
+   "b62564ad",
+   "帝皇之子老兵等級"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "6d8f4bd2",
+   "無瑕之刃"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "6d8f4bd2",
+   "無瑕之刃"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "35eee6ff",
+   "色孽魔女"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "561a23c3",
+   "色孽使者"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "97dee793",
+   "色孽巫師"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "7076d14b",
+   "音波無畏機兵"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "7076d14b",
+   "音波無畏機兵"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>裝備複合爆彈槍</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "恐爪空投艙"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "873169ef",
+   "噪音戰士"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "873169ef",
+   "噪音戰士"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "3081778e",
+   "爆音砲"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "混沌掠食者戰車"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "混沌辯護者戰車"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "邪教徒"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "98a13abb",
+   "帝皇之子軍團戰士"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "98a13abb",
+   "帝皇之子軍團戰士"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "e398532f",
+   "魅惑者"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "e398532f",
+   "魅惑者"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "16fc215a",
+   "色孽邪獸"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "aceaaf6d",
+   "噪樂領主"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "混沌蘭德掠襲者"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "混沌蘭德掠襲者"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "7bebad24",
+   "狂喜領主"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "7bebad24",
+   "狂喜領主"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "7bebad24",
+   "狂喜領主"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "fe0e1943",
+   "混沌終結者"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>冠軍：超載電漿</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>冠軍：超載電漿</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "末日魔彈"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "將<b>末日魔彈</b>能力升級為<b>末日魔彈：亞空間閃電</b>。增加效果範圍。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>無視掩體和駐防地</indent>\n\n賦予能力：\n• <indent=3%><b>爆裂榴彈發射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>電漿毀滅砲超載</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "b2feddbe",
+   "提升放縱獲得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "邪教徒通訊陣列"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>冠軍：超載電漿</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "56388bcb",
+   "提升放縱獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "b5d389c9",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>射程長</indent>\n\n賦予能力：\n• <indent=3%><b>致命音符</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>對載具效果佳</indent>\n• <indent=3%>提升移動速度</indent>\n\n賦予能力：\n• <indent=3%><b>電漿手槍：超載</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "f591b37b",
+   "解鎖噪音戰士、魅惑者和額外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "解鎖混沌掠食者戰車、混沌蘭德掠襲者和額外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "de083a22",
+   "解鎖混沌終結者、音波無畏機兵和額外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>對裝甲單位效果佳</indent>\n• <indent=3%>造成範圍傷害</indent>\n\n賦予能力：\n• <indent=3%><b>電漿毀滅砲超載</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "電漿毀滅砲超載"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "複合爆彈槍/動力劍"
+  ]
+ }
+}

@@ -1,0 +1,800 @@
+{
+ "_comment": "Translation into it-IT, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Emperor's Children": "Figli dell'Imperatore",
+  "Fulgrim": "Fulgrim",
+  "The Phoenician, Daemon Primarch of Slaanesh.": "Il Fenicio, Primarca Demone di Slaanesh.",
+  "Lord Exultant": "Signore Esultante",
+  "Seeks the perfect duel.": "Cerca il duello perfetto.",
+  "Sorcerer of Slaanesh": "Stregone di Slaanesh",
+  "Whispers and warpfire.": "Sussurri e fuoco del Warp.",
+  "Herald of Slaanesh": "Araldo di Slaanesh",
+  "Leads the dance.": "Guida la danza.",
+  "Lord Kakophonist": "Signore Cacofonista",
+  "Conducts the wall of sound.": "Dirige il muro di suono.",
+  "Excess": "Eccesso",
+  "Every sensation feeds it: each kill, and each place taken most of all.": "Ogni sensazione lo alimenta: ogni uccisione e, più di tutto, ogni luogo conquistato.",
+  "Chaos Rhino": "Rhino del Caos",
+  "Transport": "Trasporto",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Trasporta due squadre</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Armamento leggero</indent>",
+  "Combi-Bolter": "Combirequiem",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
+  "Flamer Infantry": "Fanteria con lanciafiamme",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Efficace contro la fanteria</indent>",
+  "The Final Encore": "Il Bis Finale",
+  "Avatar": "Avatar",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Colpisce interi gruppi</indent>\n• <indent=3%>Abbatte le strutture</indent>\n• <indent=3%>Lento, non può ritirarsi</indent>",
+  "Mirrored Theatre": "Teatro degli specchi",
+  "Sacrifice": "Sacrificio",
+  "Right-click sends infantry in, for good. When full, The Final Encore comes after 30 s. If it falls before that, all is lost.": "Fai clic destro per inviare fanteria, che non tornerà. Quando è pieno, Il Bis Finale arriva dopo 30 s. Se il teatro cade prima, tutto è perduto.",
+  "Deafening Finale": "Finale assordante",
+  "Enemies within 40 m are 30 % slower and deal 20 % less damage for 10 seconds.": "I nemici entro 40 m sono più lenti del 30% e infliggono il 20% di danni in meno per 10 secondi.",
+  "Cutting Reflections": "Riflessi taglienti",
+  "Enemies close to him lose armour and take damage.": "I nemici vicini a lui perdono armatura e subiscono danni.",
+  "Frag Grenades": "Granate a frammentazione",
+  "Mark for Death": "Marchiato a morte",
+  "Redeployment Time": "Tempo di nuovo schieramento",
+  "Rapture": "Estasi",
+  "Deals more damage and pierces armour better for a duration. Takes more damage meanwhile.": "Infligge più danni e perfora meglio le armature per breve tempo, ma subisce più danni.",
+  "Perfect Stroke": "Colpo perfetto",
+  "Deals more damage and pierces armour far better for a duration.": "Infligge più danni e perfora molto meglio le armature per breve tempo.",
+  "Quicksilver": "Argento vivo",
+  "Takes less melee damage.": "Subisce meno danni in mischia.",
+  "Wall of Noise": "Muro di rumore",
+  "Enemies in range move slower and deal less damage for a duration.": "I nemici nel raggio d'azione si muovono più lentamente e infliggono meno danni per breve tempo.",
+  "Shattering Chord": "Accordo devastante",
+  "Enemies in range lose Armour and take more damage for a duration.": "I nemici nel raggio d'azione perdono armatura e subiscono più danni per breve tempo.",
+  "Warp Step": "Passo del Warp",
+  "Vanish and appear at target location in range.": "Svanisci e riappari nella posizione bersaglio nel raggio d'azione.",
+  "Stupefying Musk": "Effluvio inebriante",
+  "Enemies nearby move slower and deal less damage. Several units with it count once.": "I nemici vicini si muovono più lentamente e infliggono meno danni. Più unità con questa abilità contano una volta sola.",
+  "Fire Frenzy": "Frenesia di fuoco",
+  "Greatly increases attack speed for a duration. Takes more damage meanwhile.": "Aumenta notevolmente la velocità d'attacco per breve tempo, ma subisce più danni.",
+  "Fatal Embrace": "Abbraccio fatale",
+  "Kill a member of target enemy unit and restore HP. Deals damage to Commanders and machines instead.": "Uccidi un membro dell'unità nemica bersaglio e ripristina PS. Ai Comandanti e alle macchine infligge invece danni.",
+  "Smoke Launchers": "Lanciafumogeni",
+  "Takes less damage for a duration.": "Subisce meno danni per breve tempo.",
+  "Phoenician's Perfection": "Perfezione del Fenicio",
+  "Emperor's Children nearby deal more damage and move faster.": "Le unità dei Figli dell'Imperatore vicine infliggono più danni e si muovono più velocemente.",
+  "Perfect Duel": "Duello perfetto",
+  "Strike target enemy with one mighty blow. Throws back enemies nearby.": "Colpisci il nemico bersaglio con un colpo possente. Respinge i nemici vicini.",
+  "Headlong Dance": "Danza sfrenata",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Carica verso la posizione bersaglio, danneggiando e atterrando i nemici colpiti. Prima scollega l'unità.",
+  "Quickening Rhythm": "Ritmo incalzante",
+  "Increases damage dealt by units in range for a duration.": "Aumenta per breve tempo i danni inflitti dalle unità nel raggio d'azione.",
+  "Rising Cacophony": "Cacofonia crescente",
+  "Increases attack speed for units in range for a duration.": "Aumenta per breve tempo la velocità d'attacco delle unità nel raggio d'azione.",
+  "Bound Daemon": "Demone vincolato",
+  "Praise the Dark Prince": "Lode al Principe Oscuro",
+  "Increases damage dealt by the Commander.": "Aumenta i danni inflitti dal Comandante.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Blastmaster: Sovraccarico</b></indent>",
+  "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Spara una nota lacerante contro il nemico bersaglio</indent>\n• <indent=3%>Nega la copertura</indent>",
+  "Sonic Infantry": "Fanteria sonica",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace a lunga distanza</indent>\n• <indent=3%>Rallenta e indebolisce i nemici</indent>\n• <indent=3%>Non può sparare mentre si muove</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Argento vivo: difficile da colpire</indent>",
+  "Daemon Beasts": "Bestie demoniache",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>L'effluvio indebolisce i nemici vicini</indent>",
+  "Anti-Infantry Daemon Engine": "Macchina demoniaca anti-fanteria",
+  "All-Purpose Daemon Engine": "Macchina demoniaca multiuso",
+  "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>Uccide con la voce</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Sprona il suo esercito</indent>",
+  "Frag Launcher": "Lanciatore a frammentazione",
+  "Terminator Muster": "Adunata dei Terminator",
+  "Blastmaster: Overcharge": "Blastmaster: Sovraccarico",
+  "Grand Crescendo": "Gran crescendo",
+  "Blade Champion: Overcharged Plasma": "Campione: Plasma sovraccarico",
+  "Kakophonist's Choir": "Coro del Cacofonista",
+  "Champion: Overcharged Plasma": "Campione: Plasma sovraccarico",
+  "Plasma Destroyer Overcharge": "Sovraccarico del distruttore plasma",
+  "Havoc Launcher": "Lanciamissili havoc",
+  "Coven: Warp Wards": "Congrega: Protezioni del Warp",
+  "Retinue: Hardened": "Seguito: Temprato",
+  "Lord's Retinue": "Seguito del Signore",
+  "Killing Note": "Nota letale",
+  "Resonance Mine": "Mina a risonanza",
+  "Heavy Plasma Pistol": "Pistola plasma pesante",
+  "Blade Champion: Chainsword and Plasma Pistol": "Campione: Spada a catena e pistola plasma",
+  "Noise Champion: Sonic Bolt Pistol": "Campione del Rumore: Pistola requiem sonica",
+  "Killing Note: Sustained": "Nota letale: Prolungata",
+  "Plasma Pistol: Overcharge": "Pistola plasma: Sovraccarico",
+  "Force Staff": "Bastone psichico",
+  "Coven: Warp Fury": "Congrega: Furia del Warp",
+  "Last Dance": "Ultima danza",
+  "Aura of Dread": "Aura di terrore",
+  "Dancing Troupe": "Compagnia di danza",
+  "Marksman Bolters": "Requiem di precisione",
+  "Doom Siren": "Sirena funesta",
+  "Sorcerer's Coven": "Congrega dello Stregone",
+  "Combat Elixirs": "Elisir da combattimento",
+  "Doombolt: Warp Lightning": "Dardo funesto: Fulmini del Warp",
+  "Dancer's Glaive": "Falcione della danzatrice",
+  "Plasma Pistol": "Pistola plasma",
+  "Warp-Forged Plate": "Corazza forgiata nel Warp",
+  "Sonic Bolt Pistol": "Pistola requiem sonica",
+  "Dazzling Steps": "Passi abbaglianti",
+  "Mark of Chaos": "Marchio del Caos",
+  "Blade Champion: Power Maul and Plasma Pistol": "Campione: Mazza potenziata e pistola plasma",
+  "Blade Champion: Power Sword and Plasma Pistol": "Campione: Spada potenziata e pistola plasma",
+  "Call to Slaughter": "Chiamata al massacro",
+  "Daemon Blade": "Lama demoniaca",
+  "Warpflame": "Fiamma del Warp",
+  "Maddening Allure": "Fascino folle",
+  "Blade Champion: Power Sword and Hand Flamer": "Campione: Spada potenziata e pistola lanciafiamme",
+  "Rapid-Fire Bolters": "Requiem a fuoco rapido",
+  "Sonic Blaster": "Blaster sonico",
+  "Blastmaster": "Blastmaster",
+  "Twin Lascannon": "Doppio cannone laser",
+  "Doombolt": "Dardo funesto",
+  "Opening Step": "Passo d'apertura",
+  "Duelling Blade": "Lama da duello",
+  "Blade Mastery": "Maestria della lama",
+  "Perfect Parry": "Parata perfetta",
+  "Flawless Strikes": "Colpi impeccabili",
+  "Pain Is Pleasure": "Il dolore è piacere",
+  "Flashing Blades": "Lame balenanti",
+  "Champion: Power Maul and Plasma Pistol": "Campione: Mazza potenziata e pistola plasma",
+  "Blade Champion: Power Maul and Bolt Pistol": "Campione: Mazza potenziata e pistola requiem",
+  "Blade Champion: Power Sword and Bolt Pistol": "Campione: Spada potenziata e pistola requiem",
+  "Reaper Autocannon": "Cannone automatico mietitore",
+  "Missile Launcher": "Lanciamissili",
+  "Warp-Hardened Armour": "Armatura temprata nel Warp",
+  "Jump Pack Assault": "Assalto con Reattori Dorsali",
+  "Champion: Power Sword and Hand Flamer": "Campione: Spada potenziata e pistola lanciafiamme",
+  "Flamers": "Lanciafiamme",
+  "Piercing Sonic Cannons": "Cannoni sonici perforanti",
+  "Plasma Destroyer": "Distruttore plasma",
+  "Hellfire Flamers": "Lanciafiamme del fuoco infernale",
+  "Final Flourish": "Gran finale",
+  "Reinforced Turrets I": "Torrette rinforzate I",
+  "Reinforced Turrets II": "Torrette rinforzate II",
+  "Listening Post Plating I": "Corazzatura dei Posti d'ascolto I",
+  "Listening Post Plating II": "Corazzatura dei Posti d'ascolto II",
+  "Listening Post Plating III": "Corazzatura dei Posti d'ascolto III",
+  "Blooded Engines": "Macchine veterane",
+  "Chains of Torment": "Catene del tormento",
+  "Noise Marines Reinforcements": "Rinforzi di Marines del Rumore",
+  "Terminators from the Warp": "Terminator dal Warp",
+  "Grenade Launchers": "Lanciagranate",
+  "Jump Packs": "Reattori Dorsali",
+  "Amplified Blastmasters": "Blastmaster amplificati",
+  "Fortify Listening Post": "Fortifica Posto d'ascolto",
+  "Fortify Listening Post II": "Fortifica Posto d'ascolto II",
+  "Doombolt: Daze": "Dardo funesto: Stordimento",
+  "Hardened Structures": "Strutture rinforzate",
+  "Unholy Vigour I": "Vigore empio I",
+  "Unholy Vigour II": "Vigore empio II",
+  "Unholy Vigour III": "Vigore empio III",
+  "Sharpened Claws": "Artigli appuntiti",
+  "Curse of Chaos": "Maledizione del Caos",
+  "Shroud of Shadow": "Sudario d'ombra",
+  "Daemonforged Weapons I": "Armi forgiate dai demoni I",
+  "Daemonforged Weapons II": "Armi forgiate dai demoni II",
+  "Daemonforged Weapons III": "Armi forgiate dai demoni III",
+  "Long War Veterans": "Veterani della Lunga Guerra",
+  "Temple Muster": "Adunata del Tempio",
+  "Scavenged Armour": "Armature recuperate",
+  "Dance of Excess": "Danza dell'eccesso",
+  "Warp Storm": "Tempesta del Warp",
+  "Warp Rift": "Squarcio del Warp",
+  "Perfect Pitch": "Intonazione perfetta",
+  "Fiends of Slaanesh Reinforcements": "Rinforzi di Diavoli di Slaanesh",
+  "Heavy Flamer": "Lanciafiamme pesante",
+  "Expand Chaos Temple": "Amplia Tempio del Caos",
+  "Expand Machine Pit": "Amplia Fossa delle macchine",
+  "Expand Daemon Pit": "Amplia Fossa dei demoni",
+  "Warp Gate Capacity": "Capacità del Portale del Warp",
+  "Dreadclaw": "Dreadclaw",
+  "Heldrake Strike": "Attacco dell'Heldrake",
+  "Warp Sight": "Visione del Warp",
+  "Blastmasters": "Blastmaster",
+  "Chaos Vindicator": "Vindicator del Caos",
+  "Warp Shield": "Scudo del Warp",
+  "Wailing Sonic Cannons": "Cannoni sonici ululanti",
+  "Dreadclaw Plating": "Corazzatura delle Dreadclaw",
+  "Shrouding Rites": "Riti del sudario",
+  "Blooded Warband": "Banda veterana",
+  "Dreadnought Hide": "Corazza dei Dreadnought",
+  "Chaos Predator": "Predator del Caos",
+  "Warptime": "Tempo del Warp",
+  "Demolisher Cannon": "Cannone Demolisher",
+  "Dreadclaw Weapons": "Armi delle Dreadclaw",
+  "Tank Armour I": "Corazza dei carri I",
+  "Tank Armour II": "Corazza dei carri II",
+  "Dark Favour": "Favore oscuro",
+  "Autocannon Turret": "Torretta con cannone automatico",
+  "Relentless Advance": "Avanzata implacabile",
+  "Daemonic Wards": "Protezioni demoniache",
+  "Dreadnought Frame I": "Telaio dei Dreadnought I",
+  "Dreadnought Frame II": "Telaio dei Dreadnought II",
+  "Numbed Nerves": "Nervi intorpiditi",
+  "Sonic Dreadnought": "Dreadnought Sonico",
+  "Reserve Capacity": "Capacità della Riserva",
+  "Flawless Blades": "Lame Impeccabili",
+  "Flawless Blades (Jump Packs)": "Lame Impeccabili (Reattori Dorsali)",
+  "Sacrificial Circle": "Cerchio sacrificale",
+  "Plasma Generator": "Generatore al plasma",
+  "Daemonic Roar": "Ruggito demoniaco",
+  "Dark Chirurgery": "Chirurgia oscura",
+  "Swift Conquest I": "Conquista rapida I",
+  "Swift Conquest II": "Conquista rapida II",
+  "Plasma Siphon I": "Sifone al plasma I",
+  "Plasma Siphon II": "Sifone al plasma II",
+  "Plasma Siphon III": "Sifone al plasma III",
+  "Swift Reserves": "Riserve rapide",
+  "Chaos Land Raider": "Land Raider del Caos",
+  "Listening Post": "Posto d'ascolto",
+  "Emperor's Children Legionaries": "Legionari dei Figli dell'Imperatore",
+  "Warp Gate": "Portale del Warp",
+  "Daemonettes": "Demonette",
+  "Noise Marines": "Marines del Rumore",
+  "Chaos Terminators": "Terminator del Caos",
+  "Chaos Temple": "Tempio del Caos",
+  "Machine Pit": "Fossa delle macchine",
+  "Daemon Pit": "Fossa dei demoni",
+  "Heavy Bolter Turret": "Torretta con requiem pesante",
+  "Hellfire Tower": "Torre del fuoco infernale",
+  "Daemonic Charge": "Carica demoniaca",
+  "Burning Desire": "Desiderio ardente",
+  "Cultists": "Cultisti",
+  "Tormentors": "Tormentatori",
+  "Fiends of Slaanesh": "Diavoli di Slaanesh",
+  "Seducer": "Seduttore",
+  "Power Node": "Nodo energetico",
+  "Aspiring Champions": "Aspiranti Campioni",
+  "Desecrated Stronghold": "Roccaforte profanata",
+  "Alpha Legion": "Legione Alpha",
+  "Black Legion": "Legione Nera",
+  "Death Guard": "Guardia della Morte",
+  "Iron Warriors": "Guerrieri di Ferro",
+  "Night Lords": "Signori della Notte",
+  "Thousand Sons": "Mille Figli",
+  "Word Bearers": "Portatori della Parola",
+  "World Eaters": "Divoratori di Mondi",
+  "Belfry": "Campanile",
+  "Cultist": "Cultista",
+  "Legionary": "Legionario",
+  "Flamer": "Lanciafiamme",
+  "Flawless Blade": "Lama Impeccabile",
+  "Terminator": "Terminator",
+  "Noise Marine": "Marine del Rumore",
+  "Noise Marine Blastmaster": "Marine del Rumore con Blastmaster",
+  "Noise Champion": "Campione del Rumore",
+  "Flawless Blade Jump": "Lama Impeccabile con reattore",
+  "Noise Champion Jump": "Campione del Rumore con reattore",
+  "Daemonette": "Demonetta",
+  "Fiend": "Diavolo",
+  "Lord": "Signore",
+  "Sorcerer": "Stregone",
+  "Herald": "Araldo",
+  "Kakophonist": "Cacofonista",
+  "Dreadnought": "Dreadnought",
+  "Predator": "Predator",
+  "Vindicator": "Vindicator",
+  "Rhino": "Rhino",
+  "Land Raider": "Land Raider",
+  "Headquarters": "Quartier generale",
+  "Temple": "Tempio",
+  "Circle": "Cerchio",
+  "Warpgate": "Portale del Warp",
+  "Listening Post 2": "Posto d'ascolto 2",
+  "Listening Post 3": "Posto d'ascolto 3",
+  "Generator": "Generatore",
+  "Turret": "Torretta",
+  "Turret Missile": "Torretta lanciamissili",
+  "Tower": "Torre",
+  "Terminator Autocannon": "Terminator con cannone automatico",
+  "Terminator Flamer": "Terminator con lanciafiamme",
+  "Dreadnought Blastmaster": "Dreadnought con Blastmaster",
+  "Lord Plasma": "Signore con plasma",
+  "Kakophonist Plasma": "Cacofonista con plasma"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_description": [
+   "5d7ea720",
+   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "bcd91635",
+   "Roccaforte profanata"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Posto d'ascolto I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "66ac0613",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede un requiem pesante</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Posto d'ascolto II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "cd20a7a0",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Possiede un cannone automatico mietitore</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Posto d'ascolto III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "c2a73766",
+   "Tempio del Caos"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "c2a73766",
+   "Tempio del Caos"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "a5d94bb8",
+   "Fossa delle macchine"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "a5d94bb8",
+   "Fossa delle macchine"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "46a22587",
+   "Fossa dei demoni"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "46a22587",
+   "Fossa dei demoni"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "3db7f269",
+   "Portale del Warp"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "4a801b45",
+   "Cerchio sacrificale"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "8fb88875",
+   "Torre del fuoco infernale"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "8fb88875",
+   "Torre del fuoco infernale"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Torretta con requiem pesante"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Torretta con requiem pesante"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "6b121a8c",
+   "Struttura potenziata richiesta: Fossa dei demoni"
+  ],
+  "rec_spm_build_production1": [
+   "34eb9d87",
+   "Costruisci un Tempio del Caos"
+  ],
+  "rec_spm_build_production2": [
+   "4ebaaf44",
+   "Costruisci una Fossa delle macchine"
+  ],
+  "rec_spm_build_production3": [
+   "c3231a40",
+   "Costruisci una Fossa dei demoni"
+  ],
+  "rec_spm_build_production3_plain": [
+   "181c500c",
+   "Costruisci per produrre l'élite della banda"
+  ],
+  "rec_spm_build_redeployment": [
+   "a54afed4",
+   "Costruisci un Portale del Warp"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6f6ad358",
+   "Costruisci un Cerchio sacrificale"
+  ],
+  "rec_spm_research_production1_s1": [
+   "70b5d118",
+   "Ricerca disponibile: Tempio del Caos"
+  ],
+  "rec_spm_research_production1_s2": [
+   "70b5d118",
+   "Ricerca disponibile: Tempio del Caos"
+  ],
+  "rec_spm_research_production2_s1": [
+   "f5b72bee",
+   "Ricerca disponibile: Fossa delle macchine"
+  ],
+  "rec_spm_research_production2_s2": [
+   "f5b72bee",
+   "Ricerca disponibile: Fossa delle macchine"
+  ],
+  "rec_spm_research_production3_s1": [
+   "9c013bfc",
+   "Ricerca disponibile: Fossa dei demoni"
+  ],
+  "rec_spm_research_production3_s2": [
+   "9c013bfc",
+   "Ricerca disponibile: Fossa dei demoni"
+  ],
+  "rec_spm_research_researchcenter": [
+   "df731498",
+   "Ricerca disponibile: Cerchio sacrificale"
+  ],
+  "rec_spm_upgrade_production1": [
+   "d8b681c4",
+   "Potenziamento disponibile: Tempio del Caos"
+  ],
+  "rec_spm_upgrade_production2": [
+   "515e1932",
+   "Potenziamento disponibile: Fossa delle macchine"
+  ],
+  "rec_spm_upgrade_production3": [
+   "98ae25f9",
+   "Potenziamento disponibile: Fossa dei demoni"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "c9962853",
+   "Aumenta i danni inflitti dalle unità delle Fosse dei demoni."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "24f1fb82",
+   "Aumenta i danni in mischia inflitti dagli Diavoli di Slaanesh."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "f9f44a25",
+   "Riduce notevolmente i tempi di produzione, anche in Riserva, dei Terminator del Caos."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "5d594d36",
+   "Aumenta l'ottenimento di ESP per le unità delle Fosse dei demoni."
+  ],
+  "res_spm_production3_xp_buff_1_name": [
+   "2adf8e70",
+   "Eroi della banda"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "422e7687",
+   "Riduce il tempo di produzione delle unità del Tempio del Caos."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "b41fc097",
+   "Aumenta la capacità massima dei Portali del Warp."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "5dd5c0c7",
+   "Riduce il tempo di schieramento delle unità dalla Riserva e dal Portale del Warp.\n\nRimuove il tempo di schieramento aggiuntivo per le strutture fuori dal raggio di una Roccaforte profanata."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "06666ea4",
+   "Aumenta l'armatura di queste unità:\n• <indent=3%>Cultisti</indent>\n• <indent=3%>Legionari dei Figli dell'Imperatore</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "60503dc2",
+   "Aumenta Salvataggio Invulnerabile per queste unità:\n• <indent=3%>Dreadnought Sonico</indent>\n• <indent=3%>Predator del Caos e Vindicator del Caos</indent>\n• <indent=3%>Land Raider del Caos</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "91a407a9",
+   "Aumenta i PS massimi di queste unità:\n• <indent=3%>Cultisti</indent>\n• <indent=3%>Marines del Rumore</indent>\n• <indent=3%>Seduttore</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Aumenta i PS massimi dei Posti d'ascolto e dei veicoli."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "87ea1867",
+   "Tutte le unità prodotte dal Tempio del Caos e dalle Fosse dei demoni iniziano al livello di maestria 1.\n\nNon si applica a:\n• <indent=3%>Dreadnought Sonico</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "322f4a5c",
+   "Tutte le unità prodotte dalle Fosse delle macchine iniziano al livello di maestria 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "4b2ad152",
+   "Aumenta i PS massimi di queste unità:\n• <indent=3%>Seduttore</indent>\n• <indent=3%>Dreadnought Sonico</indent>"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Campione: Plasma sovraccarico"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "d6b3172d",
+   "Campione: Plasma sovraccarico"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "473f2f46",
+   "Dardo funesto"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "125491cd",
+   "Sovraccarico del distruttore plasma"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "b2feddbe",
+   "Aumenta l'ottenimento di Eccesso."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "b403cf9a",
+   "Sistema di comunicazione dei Cultisti"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "d6b3172d",
+   "Campione: Plasma sovraccarico"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "2d638471",
+   "Aumenta i danni inflitti e riduce i danni subiti da tutte le unità dei Figli dell'Imperatore."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "56388bcb",
+   "Aumenta l'ottenimento di Eccesso e tutti i danni inflitti da tutte le unità."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Pistola plasma: Sovraccarico"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Pistola plasma: Sovraccarico"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "5728ed5e",
+   "Nota letale"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "125491cd",
+   "Sovraccarico del distruttore plasma"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "89d4189a",
+   "Un Heldrake bombarda la posizione bersaglio, infliggendo danni a tutto ciò che si trova nel raggio d'azione."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "8819b9e4",
+   "Schiera Terminator del Caos nella posizione bersaglio."
+  ],
+  "tooltip_vet_spm_content": [
+   "b73d46ed",
+   "Le unità ottengono ESP combattendo. La maestria si acquisisce a determinate soglie di ESP.\n\nOgni livello di maestria aumenta i PS massimi dell'unità.\n\nA ogni livello di maestria aumentano anche i danni inflitti dalle unità dei Figli dell'Imperatore."
+  ],
+  "tooltip_vet_spm_title": [
+   "b62564ad",
+   "Maestria Figli dell'Imperatore"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "6d8f4bd2",
+   "Lame Impeccabili"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "6d8f4bd2",
+   "Lame Impeccabili"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "35eee6ff",
+   "Demonette"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "561a23c3",
+   "Araldo di Slaanesh"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "97dee793",
+   "Stregone di Slaanesh"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "7076d14b",
+   "Dreadnought Sonico"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "7076d14b",
+   "Dreadnought Sonico"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "5d7ea720",
+   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "edaedb61",
+   "Dreadclaw"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "873169ef",
+   "Marines del Rumore"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "873169ef",
+   "Marines del Rumore"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "3081778e",
+   "Blastmaster"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "819e1bad",
+   "Predator del Caos"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "77eca417",
+   "Vindicator del Caos"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "49d7e7fc",
+   "Cultisti"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "98a13abb",
+   "Legionari dei Figli dell'Imperatore"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "98a13abb",
+   "Legionari dei Figli dell'Imperatore"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "e398532f",
+   "Seduttore"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "e398532f",
+   "Seduttore"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "16fc215a",
+   "Diavoli di Slaanesh"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "aceaaf6d",
+   "Signore Cacofonista"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "3f5a8a84",
+   "Land Raider del Caos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "3f5a8a84",
+   "Land Raider del Caos"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "7bebad24",
+   "Signore Esultante"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "7bebad24",
+   "Signore Esultante"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "7bebad24",
+   "Signore Esultante"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "fe0e1943",
+   "Terminator del Caos"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "473f2f46",
+   "Dardo funesto"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8acbf96d",
+   "Potenzia l'abilità <b>Dardo funesto</b>, che diventa <b>Dardo funesto: Fulmini del Warp</b>. Aumenta l'area d'effetto."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "82d95089",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciatore a frammentazione</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "78a0ea89",
+   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del distruttore plasma</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "b2feddbe",
+   "Aumenta l'ottenimento di Eccesso."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "b403cf9a",
+   "Sistema di comunicazione dei Cultisti"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "36f0398e",
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Posto d'ascolto I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Posto d'ascolto II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Posto d'ascolto III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "56388bcb",
+   "Aumenta l'ottenimento di Eccesso e tutti i danni inflitti da tutte le unità."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "b5d389c9",
+   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Nota letale</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pistola plasma: Sovraccarico</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "f591b37b",
+   "Sblocca Marines del Rumore, Seduttori e ricerche aggiuntive."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "f5b8f203",
+   "Sblocca Predator del Caos, Land Raider del Caos e ricerche aggiuntive."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "de083a22",
+   "Sblocca Terminator del Caos, Dreadnought Sonici e ricerche aggiuntive."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "a8101391",
+   "Lanciatore a frammentazione"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "196c0adc",
+   "• <indent=3%>Efficace contro le armature</indent>\n• <indent=3%>Infligge danni ad area</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del distruttore plasma</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "125491cd",
+   "Sovraccarico del distruttore plasma"
+  ],
+  "upg_spm_termcptuniq_weapon_default_name": [
+   "cd92bd63",
+   "Combirequiem/Spada potenziata"
+  ]
+ }
+}
