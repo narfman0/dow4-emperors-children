@@ -580,6 +580,10 @@
    "b62564ad",
    "帝皇之子老兵等級"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>可裝備跳躍背包</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "6d8f4bd2",
    "無瑕之刃"
@@ -592,9 +596,17 @@
    "35eee6ff",
    "色孽魔女"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近戰步兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "561a23c3",
    "色孽使者"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>強大靈能者</indent>\n• <indent=3%>遠程效果佳</indent>\n• <indent=3%>增強友方單位</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "97dee793",

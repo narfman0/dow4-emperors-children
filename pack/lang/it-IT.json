@@ -18,12 +18,12 @@
   "Transport": "Trasporto",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Trasporta due squadre</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Armamento leggero</indent>",
   "Combi-Bolter": "Combirequiem",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
   "Flamer Infantry": "Fanteria con lanciafiamme",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Efficace contro la fanteria</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace da vicino</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Buono contro fanteria</indent>",
   "The Final Encore": "Il Bis Finale",
   "Avatar": "Avatar",
-  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Colpisce interi gruppi</indent>\n• <indent=3%>Abbatte le strutture</indent>\n• <indent=3%>Lento, non può ritirarsi</indent>",
+  "• <indent=3%>Strikes whole groups</indent>\n• <indent=3%>Breaks buildings</indent>\n• <indent=3%>Slow, cannot retreat</indent>": "• <indent=3%>Colpisce interi gruppi</indent>\n• <indent=3%>Abbatte le strutture</indent>\n• <indent=3%>Lento, non si ritira</indent>",
   "Mirrored Theatre": "Teatro degli specchi",
   "Sacrifice": "Sacrificio",
   "Right-click sends infantry in, for good. When full, The Final Encore comes after 30 s. If it falls before that, all is lost.": "Fai clic destro per inviare fanteria, che non tornerà. Quando è pieno, Il Bis Finale arriva dopo 30 s. Se il teatro cade prima, tutto è perduto.",
@@ -67,15 +67,15 @@
   "Bound Daemon": "Demone vincolato",
   "Praise the Dark Prince": "Lode al Principe Oscuro",
   "Increases damage dealt by the Commander.": "Aumenta i danni inflitti dal Comandante.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Blastmaster: Sovraccarico</b></indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Blastmaster: Sovraccarico</b></indent>",
   "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Spara una nota lacerante contro il nemico bersaglio</indent>\n• <indent=3%>Nega la copertura</indent>",
   "Sonic Infantry": "Fanteria sonica",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace a lunga distanza</indent>\n• <indent=3%>Rallenta e indebolisce i nemici</indent>\n• <indent=3%>Non può sparare mentre si muove</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Argento vivo: difficile da colpire</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Rallenta e indebolisce</indent>\n• <indent=3%>Spara solo da fermo</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Argento vivo: sfuggente</indent>",
   "Daemon Beasts": "Bestie demoniache",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>L'effluvio indebolisce i nemici vicini</indent>",
-  "Anti-Infantry Daemon Engine": "Macchina demoniaca anti-fanteria",
-  "All-Purpose Daemon Engine": "Macchina demoniaca multiuso",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Effluvio debilitante</indent>",
+  "Anti-Infantry Daemon Engine": "Macchina anti-fanteria",
+  "All-Purpose Daemon Engine": "Macchina multiuso",
   "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>Uccide con la voce</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Sprona il suo esercito</indent>",
   "Frag Launcher": "Lanciatore a frammentazione",
   "Terminator Muster": "Adunata dei Terminator",
@@ -290,7 +290,7 @@
  "borrowed": {
   "bdg_spm_droppod_stormbolter_s1_description": [
    "5d7ea720",
-   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
   ],
   "bdg_spm_droppod_stormbolter_s1_name": [
    "edaedb61",
@@ -580,9 +580,17 @@
    "b62564ad",
    "Maestria Figli dell'Imperatore"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Reattori Dorsali</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "6d8f4bd2",
    "Lame Impeccabili"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Scavalca gli ostacoli</indent>"
   ],
   "unit_spm_asintjumppack_jump_name": [
    "6d8f4bd2",
@@ -592,25 +600,49 @@
    "35eee6ff",
    "Demonette"
   ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Leader molto mobile</indent>\n• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Potenzia gli alleati</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "561a23c3",
    "Araldo di Slaanesh"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Potente psionico</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Potenzia gli alleati</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "97dee793",
    "Stregone di Slaanesh"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "7076d14b",
    "Dreadnought Sonico"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Camminatore"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Sovraccarica l'arma</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "7076d14b",
    "Dreadnought Sonico"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Camminatore"
+  ],
   "unit_spm_droppod_stormbolter_description": [
    "5d7ea720",
-   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+   "• <indent=3%>Possiede un combirequiem</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "edaedb61",
@@ -624,33 +656,69 @@
    "873169ef",
    "Marines del Rumore"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "3081778e",
    "Blastmaster"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Fanteria anticarro"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Durevolezza elevata</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "Predator del Caos"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: veicoli</indent>\n• <indent=3%>Durevolezza elevata</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
    "Vindicator del Caos"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Invisibile a distanza</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "49d7e7fc",
    "Cultisti"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "98a13abb",
    "Legionari dei Figli dell'Imperatore"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può lanciare granate</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "98a13abb",
    "Legionari dei Figli dell'Imperatore"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Infligge danni ad area</indent>\n• <indent=3%>Mobilità elevata</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "e398532f",
    "Seduttore"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Mobilità elevata</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "e398532f",
@@ -664,9 +732,21 @@
    "aceaaf6d",
    "Signore Cacofonista"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Può lanciare granate</indent>\n• <indent=3%>Durevolezza massima</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "Land Raider del Caos"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Può lanciare granate</indent>\n• <indent=3%>Durevolezza massima</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
@@ -684,17 +764,21 @@
    "7bebad24",
    "Signore Esultante"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>\n• <indent=3%>Mobilità ridotta</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "fe0e1943",
    "Terminator del Caos"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "473f2f46",
@@ -710,11 +794,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "82d95089",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciatore a frammentazione</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciatore a frammentazione</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "78a0ea89",
-   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del distruttore plasma</b></indent>"
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico del distruttore plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "b2feddbe",
@@ -726,7 +810,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "36f0398e",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Campione: Plasma sovraccarico</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "a8101391",
@@ -750,11 +834,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "b5d389c9",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Nota letale</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Nota letale</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "62c8e780",
-   "• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pistola plasma: Sovraccarico</b></indent>"
+   "• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pistola plasma: Sovraccarico</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

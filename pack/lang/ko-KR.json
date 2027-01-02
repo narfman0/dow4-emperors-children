@@ -70,10 +70,10 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>블라스트마스터: 과충전</b></indent>",
   "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>적 대상에게 꿰뚫는 음 하나를 발사함</indent>\n• <indent=3%>엄폐물을 무시함</indent>",
   "Sonic Infantry": "소닉 보병",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>적을 느리고 약하게 만듦</indent>\n• <indent=3%>이동 중에 사격할 수 없음</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>퀵실버: 맞히기 어려움</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>적을 느리고 약하게 함</indent>\n• <indent=3%>이동 중 사격 불가</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>퀵실버: 맞히기 어려움</indent>",
   "Daemon Beasts": "데몬 야수",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>사향으로 주변의 적을 약화시킴</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>사향으로 적을 약화</indent>",
   "Anti-Infantry Daemon Engine": "대보병 데몬 엔진",
   "All-Purpose Daemon Engine": "만능형 데몬 엔진",
   "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>목소리로 적을 죽임</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>자신의 군대를 몰아붙임</indent>",
@@ -584,6 +584,10 @@
    "6d8f4bd2",
    "플로리스 블레이드"
   ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "6d8f4bd2",
    "플로리스 블레이드"
@@ -600,9 +604,17 @@
    "97dee793",
    "슬라네쉬의 소서러"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>유탄 발사 가능</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "7076d14b",
    "소닉 드레드노트"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "7076d14b",
@@ -624,13 +636,25 @@
    "873169ef",
    "노이즈 마린"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "3081778e",
    "블라스트마스터"
   ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "819e1bad",
    "카오스 프레데터"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "77eca417",
@@ -648,6 +672,10 @@
    "98a13abb",
    "엠퍼러스 칠드런 리저너리"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>높은 기동성</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "e398532f",
    "시듀서"
@@ -664,25 +692,53 @@
    "aceaaf6d",
    "로드 카코포니스트"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "3f5a8a84",
    "카오스 랜드 레이더"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "3f5a8a84",
    "카오스 랜드 레이더"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "7bebad24",
    "로드 익설턴트"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "7bebad24",
    "로드 익설턴트"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "7bebad24",
    "로드 익설턴트"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "fe0e1943",

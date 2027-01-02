@@ -580,6 +580,10 @@
    "b62564ad",
    "帝皇之子老兵等级"
   ],
+  "unit_spm_asintercessor_chainswd_default_description": [
+   "fe55ce9e",
+   "• <indent=3%>近战效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可装备跳跃背包</indent>"
+  ],
   "unit_spm_asintercessor_chainswd_default_name": [
    "6d8f4bd2",
    "无瑕之刃"
@@ -591,6 +595,10 @@
   "unit_spm_bladeguard_default_name": [
    "35eee6ff",
    "欲魔"
+  ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近战步兵"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "561a23c3",
