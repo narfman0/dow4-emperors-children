@@ -70,13 +70,14 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Бластмастер: Перегрузка</b></indent>",
   "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Выпускает в указанного врага одну пронзительную ноту.</indent>\n• <indent=3%>Игнорирует укрытия.</indent>",
   "Sonic Infantry": "Акустическая пехота",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Замедляет, ослабляет.</indent>\n• <indent=3%>Огонь только с места.</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Замедляет, ослабляет.</indent>\n• <indent=3%>Огонь только с места.</indent>",
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Ртуть: по ним трудно попасть.</indent>",
   "Daemon Beasts": "Демонические звери",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Огромная скорость.</indent>\n• <indent=3%>Мускус ослабляет.</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk saps nearby foes</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Огромная скорость.</indent>\n• <indent=3%>Мускус ослабляет.</indent>",
   "Anti-Infantry Daemon Engine": "Машина против пехоты",
   "All-Purpose Daemon Engine": "Демон-машина",
   "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>Убивает своим голосом.</indent>\n• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гонит свою армию вперед.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза тяжелой брони.</indent>\n• <indent=3%>Против техники.</indent>",
   "Frag Launcher": "Осколочный гранатомет",
   "Terminator Muster": "Сбор терминаторов",
   "Blastmaster: Overcharge": "Бластмастер: Перегрузка",
@@ -663,10 +664,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "873169ef",
    "Шумовые десантники"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза тяжелой брони.</indent>\n• <indent=3%>Против техники.</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "3081778e",

@@ -70,13 +70,14 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Blastmaster: Przeciążenie</b></indent>",
   "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Wystrzel przeszywający dźwięk we wrogi cel</indent>\n• <indent=3%>Ignoruje osłony</indent>",
   "Sonic Infantry": "Piechota Dźwiękowa",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Spowalnia, osłabia</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Spowalnia, osłabia</indent>\n• <indent=3%>Strzela tylko z miejsca</indent>",
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Żywe Srebro: trudno trafić</indent>",
   "Daemon Beasts": "Demoniczne Bestie",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Piżmo osłabia wrogów</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk saps nearby foes</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Piżmo osłabia wrogów</indent>",
   "Anti-Infantry Daemon Engine": "Machina na piechotę",
   "All-Purpose Daemon Engine": "Machina Demonów",
   "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>Zabija swoim głosem</indent>\n• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Popędza swoją armię</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>",
   "Frag Launcher": "Wyrzutnia Odłamkowa",
   "Terminator Muster": "Zaciąg Terminatorów",
   "Blastmaster: Overcharge": "Blastmaster: Przeciążenie",
@@ -663,10 +664,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "873169ef",
    "Marines Hałasu"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Świetne na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "3081778e",

@@ -70,13 +70,14 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>ブラストマスター：オーバーチャージ</b></indent>",
   "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>対象の敵に、貫く音を一発放つ</indent>\n• <indent=3%>遮蔽物を無効化する</indent>",
   "Sonic Infantry": "音響歩兵",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵を鈍らせ、弱体化</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>敵を鈍らせ、弱体化</indent>\n• <indent=3%>移動中は射撃できない</indent>",
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>疾風迅雷：攻撃が当たりにくい</indent>",
   "Daemon Beasts": "ディーモンの獣",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>麝香で周囲の敵を弱める</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk saps nearby foes</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>麝香で周囲の敵を弱める</indent>",
   "Anti-Infantry Daemon Engine": "対歩兵ディーモンエンジン",
   "All-Purpose Daemon Engine": "万能ディーモンエンジン",
   "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>声で敵を殺す</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>自軍を駆り立てる</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>",
   "Frag Launcher": "フラグランチャー",
   "Terminator Muster": "ターミネイター召集",
   "Blastmaster: Overcharge": "ブラストマスター：オーバーチャージ",
@@ -647,10 +648,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "873169ef",
    "ノイズマリーン"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "3081778e",

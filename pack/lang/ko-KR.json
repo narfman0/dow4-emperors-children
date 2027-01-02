@@ -70,13 +70,14 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>블라스트마스터: 과충전</b></indent>",
   "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>적 대상에게 꿰뚫는 음 하나를 발사함</indent>\n• <indent=3%>엄폐물을 무시함</indent>",
   "Sonic Infantry": "소닉 보병",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>적을 느리고 약하게 함</indent>\n• <indent=3%>이동 중 사격 불가</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>적을 느리고 약하게 함</indent>\n• <indent=3%>이동 중 사격 불가</indent>",
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>퀵실버: 맞히기 어려움</indent>",
   "Daemon Beasts": "데몬 야수",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>사향으로 적을 약화</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk saps nearby foes</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>사향으로 적을 약화</indent>",
   "Anti-Infantry Daemon Engine": "대보병 데몬 엔진",
   "All-Purpose Daemon Engine": "만능형 데몬 엔진",
   "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>목소리로 적을 죽임</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>자신의 군대를 몰아붙임</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>",
   "Frag Launcher": "파편 발사기",
   "Terminator Muster": "터미네이터 소집",
   "Blastmaster: Overcharge": "블라스트마스터: 과충전",
@@ -635,10 +636,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "873169ef",
    "노이즈 마린"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "3081778e",

@@ -70,13 +70,14 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Blastmaster: Sovraccarico</b></indent>",
   "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Spara una nota lacerante contro il nemico bersaglio</indent>\n• <indent=3%>Nega la copertura</indent>",
   "Sonic Infantry": "Fanteria sonica",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Rallenta e indebolisce</indent>\n• <indent=3%>Spara solo da fermo</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Rallenta e indebolisce</indent>\n• <indent=3%>Spara solo da fermo</indent>",
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Argento vivo: sfuggente</indent>",
   "Daemon Beasts": "Bestie demoniache",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Effluvio debilitante</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk saps nearby foes</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Effluvio debilitante</indent>",
   "Anti-Infantry Daemon Engine": "Macchina anti-fanteria",
   "All-Purpose Daemon Engine": "Macchina multiuso",
   "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>Uccide con la voce</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Sprona il suo esercito</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>",
   "Frag Launcher": "Lanciatore a frammentazione",
   "Terminator Muster": "Adunata dei Terminator",
   "Blastmaster: Overcharge": "Blastmaster: Sovraccarico",
@@ -655,10 +656,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "873169ef",
    "Marines del Rumore"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "3081778e",

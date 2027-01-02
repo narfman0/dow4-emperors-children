@@ -70,13 +70,14 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Blastmaster: Overcharge</b></indent>": "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Blastmaster : Surcharge</b></indent>",
   "• <indent=3%>Fire one piercing note at target enemy</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Tire une note perçante sur l'ennemi ciblé</indent>\n• <indent=3%>Annule la couverture</indent>",
   "Sonic Infantry": "Infanterie sonique",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Ralentit et affaiblit</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Slows and weakens foes</indent>\n• <indent=3%>Must stop to fire</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Ralentit et affaiblit</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>",
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Quicksilver: hard to hit</indent>": "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Vif-argent : difficile à toucher</indent>",
   "Daemon Beasts": "Bêtes démoniaques",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk weakens foes nearby</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Musc affaiblissant</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Musk saps nearby foes</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Musc affaiblissant</indent>",
   "Anti-Infantry Daemon Engine": "Machine anti-infanterie",
   "All-Purpose Daemon Engine": "Machine-démon polyvalente",
   "• <indent=3%>Kills with his voice</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Drives his army on</indent>": "• <indent=3%>Tue par sa voix</indent>\n• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Galvanise son armée</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle contre blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>",
   "Frag Launcher": "Lanceur frag",
   "Terminator Muster": "Mobilisation de Terminators",
   "Blastmaster: Overcharge": "Blastmaster : Surcharge",
@@ -655,10 +656,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "873169ef",
    "Noise Marines"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle contre blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "3081778e",
